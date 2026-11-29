@@ -12,9 +12,9 @@ detection_path: business
 next_check: 2027-02-27
 safeguard: voice-video-check
 safeguard_outcome: bypassed
-summary: "In January 2024 a finance employee in Hong Kong authorised transfers of about HK$200 million (roughly £20 million) to fraudsters after a group video meeting with a fake CEO. HK01 reported that the fraud surfaced when the employee's company checked with its head office. The engineering firm Arup later confirmed it was the target of the fraud."
+summary: "In January 2024 a finance employee in Hong Kong authorised transfers of about HK$200 million (roughly £20 million) to fraudsters after a group video meeting with a fake chief financial officer (CFO). HK01 reported that the fraud surfaced when the employee's company checked with its head office. The engineering firm Arup later confirmed it was the target of the fraud."
 note_label: "Claim check"
-note: "Police believed the group meeting was pre-recorded and the government said it involved no actual interaction with the employee. HK01 reports, however, that the fake CEO asked the employee to give a short self-introduction."
+note: "Police believed the group meeting was pre-recorded and the government said it involved no actual interaction with the employee. HK01 reports, however, that the fake CFO asked the employee to give a short self-introduction."
 query: 'info.gov.hk LCQ9 "Combating frauds involving deepfake"; Arup Group Limited financial statements 2024 "fraud incident"; 深偽 視像會議 騙案 奧雅納'
 sources:
   - tier: P
@@ -132,6 +132,6 @@ Police were still investigating at the time of the June 2024 answer. The reply p
 
 **The money** We found nothing on where the money went after reaching the five accounts, or on how much of Arup's £25.4 million charge was money lost.
 
-**The safeguard** Unio Analytics file this case under voice or video checks because police claim the video meeting removed the employee's doubt. We found nothing showing that the meeting was a formal company verification step. The invitation to it came out of the fraudulent message.
+**The safeguard** Unio Analytics files this case under voice or video checks because police said the video meeting removed the employee's doubt. We found nothing showing that the meeting was a formal company verification step. The invitation to it came out of the fraudulent message.
 
 **Court records** We have not searched court records in Hong Kong or elsewhere for civil or criminal proceedings over the transfers.
