@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 title: "Florida man sentenced to 47 months in a cryptocurrency fraud case that the Justice Department says involved an AI-generated voice"
 slug: florida-ai-voice-streamer-crypto-sentence
 incident_date: 2026-11-24

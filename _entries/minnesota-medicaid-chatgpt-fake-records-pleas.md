@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 title: "Four Minnesota men plead guilty in a Medicaid fraud case that the Justice Department says involved records fabricated with ChatGPT"
 slug: minnesota-medicaid-chatgpt-fake-records-pleas
 incident_date: 2025-09-18

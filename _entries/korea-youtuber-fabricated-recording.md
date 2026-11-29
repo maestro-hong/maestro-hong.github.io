@@ -8,8 +8,8 @@ category: G
 country: South Korea
 status: charged
 ai_claim_basis: statement
-detection_path: victim
-next_check: 2026-11-28
+updated: 2026-11-28
+next_check: 2026-12-28
 safeguard: unknown
 safeguard_outcome: unknown
 summary: "On June 23, 2026, Seoul prosecutors indicted the YouTuber who runs the channel Garosero Research Institute for defaming actor Kim Soo-hyun. Using altered KakaoTalk screenshots and a voice recording, he had falsely claimed that the actor dated actress Kim Sae-ron when she was a minor. Police concluded that the recording was manipulated with AI; the National Forensic Service could not confirm this, and the indictment does not mention AI. The YouTuber has been detained since May 26, 2026 and is awaiting trial. In October, according to Kim Soo-hyun's agency, police also referred Kim Sae-ron's mother and the family's lawyer to prosecutors."
@@ -87,6 +87,31 @@ sources:
     title: "\"검찰이 '증거 조작' 프레임 씌워\"..김세의 측, 검사에 언성 높이며 보석 신청"
     url: "https://starnewskorea.com/star/2026/10/28/2026102812381193503"
     retrieved: 2026-10-29
+  - tier: S
+    outlet: Newspim
+    title: "김수현, 김세의 재판 증인 출석…4시간 30분 비공개 신문 진행"
+    url: "https://www.newspim.com/news/view/20261112000055"
+    retrieved: 2026-11-28
+  - tier: S
+    outlet: Aju Business Daily
+    title: "\"김수현과 맞붙겠다\"던 김세의…법정서 고성만 지르다 허탕"
+    url: "https://www.ajunews.com/view/20261112151649570"
+    retrieved: 2026-11-28
+  - tier: S
+    outlet: The Korea Economic Daily (Hankyung)
+    title: "'가세연' 김세의, 법정서 \"김수현에 직접 질문할래\"·\"불공정해\""
+    url: "https://www.hankyung.com/article/2026111214937"
+    retrieved: 2026-11-28
+  - tier: S
+    outlet: The Herald Business
+    title: "Kim Soo-hyun testifies at Kim Se-eui trial without facing defendant"
+    url: "https://biz.heraldcorp.com/article/10934277"
+    retrieved: 2026-11-28
+  - tier: S
+    outlet: Dailian
+    title: "김세의, 김수현 직접 신문 요청했지만 불허…혐의는 전면 부인"
+    url: "https://www.dailian.co.kr/news/view/1713844/%EA%B9%80%EC%84%B8-%EA%B9%80%EC%88%98%ED%98%84-%EC%A7%81%EC%A0%91-%EC%8B%A0%EB%AC%B8-%EC%9A%94%EC%B2%AD%ED%96%88%EC%A7%80-%EB%B6%88%ED%97%88-2026"
+    retrieved: 2026-11-28
 ---
 
 ## The allegations

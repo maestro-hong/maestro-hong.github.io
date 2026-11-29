@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 title: "Greensboro woman charged after allegedly using AI to alter insurance claim photos"
 slug: greensboro-ai-altered-photos-insurance-claims
 incident_date: 2026-06-19

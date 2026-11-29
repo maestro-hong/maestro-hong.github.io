@@ -9,7 +9,7 @@ country: South Korea
 status: convicted
 ai_claim_basis: described
 detection_path: victim
-next_check: 2026-10-28
+next_check: 2027-02-26
 safeguard: identity-check
 safeguard_outcome: bypassed
 summary: "On May 27, 2026, a man in his 30s rang the doorbell of a woman living alone in Jeju City, South Korea, showed her a police ID he had made with AI, and said he had come to carry out a search. He took cash and jewellery worth about 3 million won (about C$3,000). At the sentencing hearing on July 23, 2026, he admitted all the charges and prosecutors asked for four years in prison (Segye Ilbo, citing Yonhap). On September 10, 2026, the Jeju District Court sentenced him to two years in prison, suspended for four years, for robbery and other charges."

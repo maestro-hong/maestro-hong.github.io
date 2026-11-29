@@ -9,7 +9,7 @@ country: Canada
 status: investigating
 ai_claim_basis: statement
 detection_path: referral
-next_check: 2026-11-23
+next_check: 2026-12-28
 safeguard: provider-safeguards
 safeguard_outcome: unknown
 summary: "The RCMP arrested a Montreal minor at his home on August 21, 2026, a few weeks after the FBI shared intelligence that he was planning an attack on a school in the city. Police allege he used AI while potentially planning the attack and posted threats on Telegram against several groups, which an RCMP spokesperson identified as Muslim, Haitian and 2SLGBTQ+ communities. He has not been charged; the RCMP is seeking a terrorism peace bond, and a youth court judge released him on conditions the next day."

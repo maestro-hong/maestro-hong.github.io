@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 title: "Florida man arrested over allegedly AI-made video in false police report"
 slug: seminole-ai-video-false-police-report-arrest
 incident_date: 2026-04-08

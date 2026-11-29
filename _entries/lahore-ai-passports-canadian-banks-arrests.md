@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 title: "Three men arrested in Pakistan in a case that news reports say involved AI-generated Canadian passports"
 slug: lahore-ai-passports-canadian-banks-arrests
 incident_date: 2026-10-19

@@ -9,7 +9,7 @@ country: United States
 status: charged
 ai_claim_basis: statement
 detection_path: provider
-next_check: 2026-11-28
+next_check: 2026-12-28
 safeguard: platform-detection
 safeguard_outcome: caught
 summary: "Stuart police announced in September 2026 that they had charged Daniel Perez, 28, with possessing and viewing child sexual abuse material generated with AI. It is reported as the second such case in Martin County since Florida created a separate offence for generated material in 2024."

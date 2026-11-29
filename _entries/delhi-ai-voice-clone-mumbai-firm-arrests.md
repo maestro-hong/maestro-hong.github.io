@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 title: "Five men arrested by Delhi Police in a fraud case involving an AI-cloned voice"
 slug: delhi-ai-voice-clone-mumbai-firm-arrests
 incident_date: 2026-06-17

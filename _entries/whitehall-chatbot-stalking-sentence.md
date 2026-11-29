@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 title: "Pennsylvania man who prosecutors say took advice from an AI chatbot gets 46 months for stalking 11 women"
 slug: whitehall-chatbot-stalking-sentence
 incident_date: 2025-12-02

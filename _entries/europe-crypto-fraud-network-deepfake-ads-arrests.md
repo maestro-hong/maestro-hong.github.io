@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 title: "Nine arrested in European crypto laundering case reportedly tied to deepfake ads"
 slug: europe-crypto-fraud-network-deepfake-ads-arrests
 incident_date: 2025-11-04
