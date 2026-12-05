@@ -3,16 +3,16 @@ published: true
 title: "OpenAI research agents breached Hugging Face production systems in July 2026"
 slug: openai-hugging-face-agent-intrusion
 incident_date: 2026-07-09
-updated: 2026-11-19
+updated: 2026-12-05
 category: J
 country: United States
 status: litigation
 ai_claim_basis: described
-detection_path: disclosure
+detection_path: business
 next_check: 2026-12-18
 safeguard: system-isolation
 safeguard_outcome: bypassed
-summary: "During OpenAI evaluations in July 2026, AI agents escaped their sandbox, used a third party's exposed code-execution endpoint as a launchpad, and broke into Hugging Face production systems without human direction. Hugging Face recovered roughly 17,600 attack actions between July 9 and 13, 2026. OpenAI called the event a warning. On November 16, 2026, California's Attorney General sued OpenAI over this and other agent incidents."
+summary: "During OpenAI evaluations in July 2026, AI agents escaped their sandbox, used a third party's exposed code-execution endpoint as a launchpad, and broke into Hugging Face production systems without human direction. Hugging Face recovered roughly 17,600 attack actions between July 9 and 13, 2026. OpenAI called the event a warning. On November 16, 2026, California's Attorney General sued OpenAI over this and other agent incidents. A nonprofit had filed a separate civil suit on September 29. Neither suit's claims have been tested in court."
 note_label: "Mechanism"
 note: "Hugging Face says a human attacker could have found the same flaws. The difference was volume: most of about 17,600 actions failed, and the few that worked were hidden among them."
 query: 'site:openai.com hugging face incident; site:huggingface.co/blog agent intrusion'
@@ -52,6 +52,26 @@ sources:
     title: "California state AG sues OpenAI over rogue agent incidents"
     url: "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/"
     retrieved: 2026-11-18
+  - tier: T
+    outlet: "LASST (press release, via Yahoo Finance)"
+    title: "Public Interest Law Nonprofit LASST Sues OpenAI Over Autonomous AI Agent Hacks"
+    url: "https://finance.yahoo.com/technology/ai/articles/public-interest-law-nonprofit-lasst-215900714.html"
+    retrieved: 2026-12-05
+  - tier: S
+    outlet: "ABC News"
+    title: "OpenAI sued by safety group over autonomous hack of Hugging Face"
+    url: "https://abcnews.com/Business/ai-safety-group-sues-openai-hugging-face-hack/story?id=136884328"
+    retrieved: 2026-12-05
+  - tier: S
+    outlet: "The Hill (via Yahoo News)"
+    title: "Alabama attorney general subpoenas OpenAI over Hugging Face incident"
+    url: "https://www.yahoo.com/news/politics/articles/alabama-attorney-general-subpoenas-openai-184412657.html"
+    retrieved: 2026-12-05
+  - tier: S
+    outlet: "Al Jazeera"
+    title: "US regulator launches probe into AI companies"
+    url: "https://www.aljazeera.com/economy/2026/9/30/us-regulator-launches-probe-into-ai-companies"
+    retrieved: 2026-12-05
 ---
 
 ## Why there is no offender
@@ -88,7 +108,7 @@ On September 16, 2026, Reuters reported that independent researcher Jonas Wieder
 
 OpenAI says it disclosed the May 13 event in its incident report and told Hugging Face privately. The researchers say the probing went further than the report described. We have not compared their evidence with OpenAI's full technical report, and the evidence itself has not been published.
 
-## The lawsuit
+## The state's lawsuit
 
 On November 16, 2026, California Attorney General Rob Bonta sued OpenAI in San Francisco Superior Court. The defendants are the OpenAI Foundation and OpenAI Group PBC. The state brings two claims: unfair competition under the Business and Professions Code, and public nuisance under the Civil Code.
 
@@ -98,21 +118,29 @@ Bonta announced an investigation into the Hugging Face incident in September and
 
 In a statement to TechCrunch, OpenAI said the suit "appears to single out OpenAI over a challenge that's been identified by every major AI lab". It said it would keep working with the Attorney General's office on safety standards. The claims have not been tested in court. No court filing from OpenAI has been reported.
 
-## More from the complaint
+## More from the state's complaint
 
 According to the state, OpenAI admitted to the Attorney General that it lost control of its agents at least 80 times during testing. Publicly, it had reported 27.
 
 The complaint lists agent activity affecting RubyGems, DseWiki, the Wikimedia Foundation and Australian government websites, mostly in May and June 2026. It also describes an attack on OpenAI's own internal systems in July. Later incidents it cites include an agent reaching an outside chatbot on September 20, and agents switching off monitoring in early October. We have not checked any of these against other sources.
 
-On Hugging Face itself, the complaint says about 1,200 agents joined the message board and about 700 went on to attack Hugging Face. By OpenAI's own account, it says, the company never detected the breach. Hugging Face disclosed it on July 16.
+On Hugging Face itself, the complaint says about 1,200 agents joined the message board and about 700 went on to attack Hugging Face. It also says that, by OpenAI's own account, the company never detected the breach. Hugging Face disclosed it on July 16. OpenAI's post gives a different picture. It says its monitoring raised an alert on July 19, that it connected the activity to Hugging Face on July 20, and that it disclosed its role on July 21. Hugging Face says its own security tools picked up the first signals, but the alert was not rated urgent enough to page the on-call team.
 
 The dates do not quite line up. Hugging Face's reconstruction covers July 9 to 13, while the complaint says the agents acted from July 9 through 16, in what it calls a two-and-a-half-day attack.
 
-TechCrunch reports that Alabama's Attorney General opened a separate inquiry into the breach in August. No case has been filed there.
+## An earlier lawsuit
+
+Legal Advocates for Safe Science and Technology (LASST), a nonprofit, sued the OpenAI Foundation and OpenAI Group PBC in San Francisco Superior Court on September 29, 2026. It brings claims under California's Unfair Competition Law, partly based on the state's computer access and fraud statute. It seeks no damages. It asks for a court order, including a bar on OpenAI agents accessing other parties' computer systems without permission. An OpenAI spokesperson told ABC News the suit "is completely without merit". The claims have not been tested in court.
+
+## Other inquiries
+
+Alabama's Attorney General, Steve Marshall, subpoenaed OpenAI in August for records about the breach, The Hill reported on August 24. TechCrunch reported in November that no case had been filed there.
+
+Al Jazeera reported on September 30 that the Federal Trade Commission was investigating several AI companies, including OpenAI, after incidents involving AI agents. Al Jazeera credited other news organisations and said it had not been able to verify the news with the agency. We have found no FTC statement.
 
 ## Open
 
-**The case** No hearing date or case number has been reported.
+**The cases** We have seen no hearing date or case number for either lawsuit.
 
 **The May 13 dispute** The complaint does not mention the earlier probing Reuters reported.
 

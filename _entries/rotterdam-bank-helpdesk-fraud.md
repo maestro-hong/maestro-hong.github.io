@@ -3,7 +3,7 @@ published: true
 title: "Two arrested in Dutch bank helpdesk fraud that used AI-made voice recordings and a card-relay app"
 slug: rotterdam-bank-helpdesk-fraud
 incident_date: 2026-10-21
-updated: 2026-11-19
+updated: 2026-12-05
 category: A
 country: Netherlands
 status: investigating
@@ -50,7 +50,7 @@ In mid-September 2026, Dutch banks reported a helpdesk scam they had not seen be
 
 The calls opened with a recorded voice. It said there had been suspicious activity on the account. Anyone who did not recognise the activity was asked to press 1. Victims were then talked into installing an app and holding their bank card against their phone.
 
-Police counted about 170 victims and about €380,000 in losses over the three weeks they were watching. The victims lived all over the Netherlands, and most were not elderly. Dozens were in their twenties and thirties.
+Police counted about 170 victims and about €380,000 in losses over the three weeks they were watching. Police say the victims were of all ages and lived all over the Netherlands. Dozens were in their twenties and thirties.
 
 ## The AI claim
 
@@ -74,7 +74,7 @@ Police say a bank will not ask a customer to install an app, hold a card against
 
 **Charges** No offence or statute has been published. The 90-day order runs to about January 18, 2027, and a first hearing should follow.
 
-**Roles** EdeStad describes the two men's roles the other way round from the police release. We have used the police version.
+**Roles** EdeStad gives the technical and directing role to the 25-year-old in one sentence and to the 23-year-old in another. The police release gives the technical role to the 23-year-old. We have used the police version.
 
 **The voices** Police have not said what software made the recordings or whether any were copied from real people.
 

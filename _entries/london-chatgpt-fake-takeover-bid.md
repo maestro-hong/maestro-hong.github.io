@@ -3,7 +3,7 @@ published: true
 title: "London man who faked a £154 million takeover bid with help from ChatGPT gets a suspended sentence"
 slug: london-chatgpt-fake-takeover-bid
 incident_date: 2026-11-10
-updated: 2026-11-19
+updated: 2026-12-05
 category: B
 country: United Kingdom
 status: convicted
@@ -64,7 +64,7 @@ The FCA says the approach came from four false identities Woolcott had invented,
 
 He posted the documents from a Ryman branch. He also met Touchstone's chief executive at a central London hotel under a false name. According to the Independent, he pressed for the bid to be announced publicly.
 
-Touchstone's executives were not taken in. The prosecutor told the court the chief executive thought the offer was "too good to be true". Woolcott's own barrister called the documents "surprisingly amateurish". The shares he held were worth just under £70,000, and the court heard they would probably have doubled in value had the bid gone public. Any effect on Touchstone's share price is unreported.
+Touchstone's executives were not taken in. The prosecutor told the court the chief executive thought the offer was "too good to be true". Woolcott's own barrister called the documents "surprisingly amateurish". The Independent reports that his shares were worth just under £70,000, and that the court heard they would probably have doubled in value had the bid gone public. The FCA says he stood to gain as much as £70,000 by selling them. Any effect on Touchstone's share price is unreported.
 
 ## How he was caught
 
@@ -80,13 +80,13 @@ The FCA's sentencing release says Woolcott forged the takeover documents "using 
 
 The Independent and Tech Times both report that the prosecutor, Denis Barry, told the court what Woolcott said in his FCA interview. He used ChatGPT for document templates and guidance. He took logos from Google and signed the papers with improvised signatures.
 
-That account came from Woolcott himself, relayed by the prosecutor. The FCA's release on his guilty plea in September did not mention AI; the detail first came out at sentencing.
+That account came from Woolcott himself, relayed by the prosecutor. The FCA's release on his guilty plea in September did not mention AI; the detail first came out at sentencing. Separately, the Independent reports that he used ChatGPT to generate documents purporting to come from a bank, a law firm and a private equity business.
 
 ## Charges and sentence
 
 Woolcott pleaded guilty at Westminster Magistrates' Court on September 10, 2026 to one count of fraud by false representation and three counts of making a false instrument.
 
-On November 10, 2026 Judge Usha Karu at Southwark Crown Court sentenced him to two years in prison, suspended for two years. He must also do 200 hours of unpaid work and pay £4,627.73 towards prosecution costs. The FCA says the judge described the scheme as deliberate, sophisticated and planned. His barrister told the court he had been trying to win back money lost on Touchstone shares and called the plan foolish.
+On November 10, 2026 Judge Usha Karu at Southwark Crown Court sentenced him to two years in prison, suspended for two years. The FCA lists 14 months for each of the three forgery counts, to run concurrently. He must also do 200 hours of unpaid work and pay £4,627.73 towards prosecution costs. The FCA says the judge described the scheme as deliberate, sophisticated and planned. His barrister told the court he had been trying to win back money lost on Touchstone shares and called the plan foolish.
 
 Fraud under the Fraud Act 2006 carries up to 10 years in prison on conviction on indictment. Making a false instrument under the Forgery and Counterfeiting Act 1981 also carries up to 10 years.
 
@@ -96,11 +96,11 @@ Therese Chambers, the FCA's executive director of enforcement and market oversig
 
 **The judgment** We have not read the sentencing remarks. What the court was told about ChatGPT comes from press reports of the hearing and from the FCA release.
 
-**What ChatGPT did** Templates and guidance, according to the reports, with nothing on which documents it helped with or how much of the final wording was its.
+**What ChatGPT did** How much of the final wording came from ChatGPT is not reported.
 
 **The dates** The bid itself is undated in the coverage. The FCA gives March 2025 for the start of its investigation and September 10 and November 10, 2026 for the plea and sentence.
 
-**The sentence in detail** The FCA release lists the sentence for each count. We have not checked that breakdown against the court record.
+**The sentence in detail** The breakdown by count comes from the FCA release. We have not checked it against the court record.
 
 **Where he lives** The FCA gives Greenwich and the Independent gives Blackheath. We have used south-east London to cover both.
 

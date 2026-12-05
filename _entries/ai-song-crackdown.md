@@ -3,7 +3,7 @@ published: true
 title: "Man gets 18 months in prison for $8 million streaming fraud using AI-generated songs and bot accounts"
 slug: smith-streaming-royalty-fraud
 incident_date: 2024-09-04
-updated: 2026-11-19
+updated: 2026-12-05
 category: I
 country: United States
 status: convicted
@@ -91,7 +91,7 @@ In 2023, when the Mechanical Licensing Collective paused payments and challenged
 
 Smith was charged on September 4, 2024 with wire fraud conspiracy, wire fraud and money laundering conspiracy. Each count carries a maximum of 20 years. On March 19, 2026 Smith pleaded guilty to one count of conspiracy to commit wire fraud under a superseding information charging 18 U.S.C. § 371, which carries a maximum of five years.
 
-On September 22, 2026, the defence filed a sentencing memorandum asking for probation, arguing that the losses were so thinly spread that no artist suffered any perceptible harm. The Sentencing Guidelines range is 46 to 57 months, but the Probation Office recommended 24 months.
+On September 22, 2026, the defence filed a sentencing memorandum asking for probation, arguing that the losses were so thinly spread that no artist suffered any perceptible harm. The Sentencing Guidelines range was 46 to 57 months, and the Probation Office recommended 24 months.
 
 On October 6, 2026, Judge John G. Koeltl sentenced Smith to 18 months in prison and two years of supervised release, and ordered him to forfeit $8,091,843.64. The Justice Department release on the sentence says he obtained more than $8 million in royalties and describes the technology involved as "super intelligence".
 

@@ -3,14 +3,14 @@ published: true
 title: "Antioch man charged over AI-generated child abuse material"
 slug: antioch-ai-csam-charges
 incident_date: 2026-10-08
-updated: 2026-10-30
+updated: 2026-12-05
 category: D
 country: United States
 status: charged
 ai_claim_basis: described
 detection_path: referral
 next_check: 2026-12-21
-safeguard: provider-safeguards
+safeguard: unknown
 safeguard_outcome: unknown
 summary: "The Lake County Sheriff's Office arrested Mark E. Hansen, 42, of unincorporated Antioch, on October 8, 2026. Prosecutors approved 13 counts of obscene depiction of a purported child (each a Class 2 felony) and said more charges are expected. The investigation began with information from the National Center for Missing and Exploited Children (NCMEC) that a device in Lake County was being used to create AI-generated child sexual abuse material. The sheriff's office says more than 50,000 images and videos were found in online accounts."
 note_label: "Numbers check"
@@ -48,7 +48,7 @@ sources:
 
 The Lake County Sheriff's Office Internet Crimes Against Children team received information from NCMEC that a device in Lake County was being used to create AI-generated child sexual abuse material. Detectives traced the device to a home in Antioch. The Sheriff's Office, the Lake County State's Attorney's Office and the Illinois Attorney General's Office executed a search warrant on October 8, 2026 and seized numerous electronic devices for forensic analysis.
 
-The sheriff's release does not say who reported the case to NCMEC. The Lake and McHenry County Scanner, reporting from the first court appearance on October 9, 2026, says ten CyberTips dating back to June 2025 described the use of AI tools from Facebook and xAI. That puts more than a year between the first tip and the search warrant. No agency has confirmed which companies filed the tips or explained the delay.
+The sheriff's release does not say who reported the case to NCMEC. The Lake and McHenry County Scanner, reporting from the first court appearance on October 9, 2026, says there were ten CyberTips dating back to June 2025. That puts more than a year between the first tip and the search warrant. No agency has confirmed which companies filed the tips or explained the delay.
 
 ## The charges
 
@@ -58,7 +58,7 @@ The State's Attorney's Office approved 13 counts of obscene depiction of a purpo
 
 Illinois created Section 11-20.4 of the Criminal Code to cover obscene depictions of a "purported child": material that appears to show a person under 18 but need not depict a real child. It covers computer-generated images and video, and took effect on January 1, 2025 under Public Act 103-825.
 
-That differs from the Boulder County case, where the images were altered photographs of real children and a general child-exploitation statute applied. In Hansen's case, prosecutors have not shown that a real child was used.
+That differs from the Boulder County case, where authorities say real children are depicted and a general child-exploitation statute applied. In Hansen's case, prosecutors have not shown that a real child was used.
 
 ## The 50,000 figure
 
@@ -68,8 +68,8 @@ The sheriff's office linked Hansen to more than 50,000 images and videos in onli
 
 **Detention** No ruling from the October 9, 2026 detention hearing and no next court date have been found.
 
-**Felony class** The statute sets Class 3 for a first offence of receiving or accessing the material and Class 1 for possessing it with intent to disseminate. Class 2 applies to a second or subsequent receiving offence. The sheriff's office says each count is Class 2. Either the statute has changed since the version we found, or the charges rest on a different basis than the release suggests.
+**Which provision** The sheriff's office says each count is a Class 2 felony. Under the statute, a first offence of receiving, obtaining or accessing the material is Class 3, but Class 2 where the purported child is under 13. A second or later offence also raises the class. The sources we read do not say which provision the 13 counts rely on.
 
-**Who reported** NCMEC is the only source named by an agency. It is not known whether the AI providers filed the CyberTips themselves, or whether their safeguards refused any requests.
+**Who reported** NCMEC is the only source named by an agency. It is not known which companies filed the CyberTips, or whether any provider's safeguards refused requests.
 
 **Real children** Whether a real child was used could change the charges.

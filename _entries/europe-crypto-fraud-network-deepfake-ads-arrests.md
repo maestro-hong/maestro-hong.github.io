@@ -2,8 +2,8 @@
 published: true
 title: "Nine arrested in European crypto laundering case reportedly tied to deepfake ads"
 slug: europe-crypto-fraud-network-deepfake-ads-arrests
-incident_date: 2025-11-04
-updated: 2026-11-27
+incident_date: 2025-11-03
+updated: 2026-12-05
 category: E
 country: Several countries
 status: investigating
@@ -42,6 +42,11 @@ sources:
     title: "How Deepfakes and Call Centers Powered a €700M Crypto Scam"
     url: "https://financefeeds.com/how-deepfakes-and-call-centers-powered-a-e700m-crypto-scam/"
     retrieved: 2026-11-27
+  - tier: P
+    outlet: "Parquet de Paris (JUNALCO)"
+    title: "Communiqué de presse (3 novembre 2025)"
+    url: "https://www.tribunal-de-paris.justice.fr/sites/default/files/2025-11/2025-11-03-%20CP%20JUNALCO%20-%20blanchiment%20faux%20investissements%20crypto.pdf"
+    retrieved: 2026-12-05
 ---
 
 ## What happened
@@ -50,11 +55,13 @@ On November 4, 2025, Eurojust, the European Union's agency for judicial cooperat
 
 The release says the network set up dozens of fake cryptocurrency investment platforms that looked like legitimate websites and promised high returns. Victims were recruited through social media advertising, cold calling, fake news articles and "fake testimonials from celebrities or successful investors". Eurojust says the investigation began when authorities received several complaints from victims. It lists seizures of about €1.5 million in total across bank accounts, cryptocurrency and cash.
 
+The Paris prosecutor's office said on November 3, 2025 that a French judicial investigation, opened on June 4, covers offences including organised fraud, organised money laundering and criminal association. It said six of the nine were arrested on European warrants issued by French investigating judges. It refers to several hundred French and European victims and gives no exact count.
+
 On December 4, 2025, OCCRP reported that Europol had announced a second phase. Searches in Belgium, Bulgaria, Germany and Israel in November targeted companies and suspects linked to the online ads that fed the platforms, and OCCRP says two more people were arrested. Europol called affiliate marketing a "key pillar of the investment fraud ecosystem", OCCRP says. Europol's headline puts the laundered total at over €700 million. OCCRP's report names no suspect.
 
 ## The AI claim
 
-In the two copies of Eurojust's release we read, one of them cut short, the words "deepfake", "AI" and "artificial intelligence" do not appear. In the coverage we read, the deepfake claim first appears with the December phase. OCCRP reports Europol saying that fake investment ads impersonating celebrities, politicians and media outlets, often with deepfake videos, are a "significant challenge". OCCRP does not clearly say that this network's ads used them. Hackread and FinanceFeeds say they did. Hackread says its account comes from Europol's release, which we could not read, and FinanceFeeds gives no source. No source we read says AI generated anything.
+In the two copies of Eurojust's release we read, one of them cut short, the words "deepfake", "AI" and "artificial intelligence" do not appear. In the coverage we read, the deepfake claim first appears with the December phase. OCCRP reports Europol saying that fake investment ads impersonating celebrities, politicians and media outlets, often with deepfake videos, are a "significant challenge". OCCRP does not clearly say that this network's ads used them. Hackread and FinanceFeeds say they did. Hackread says its account comes from Europol's release, which we could not read, and FinanceFeeds gives no source. No source we read says how the videos were made or what tool was used.
 
 ## Open
 
@@ -64,8 +71,8 @@ In the two copies of Eurojust's release we read, one of them cut short, the word
 
 **The arrests** Eurojust reports nine arrests in October. OCCRP reports two more in November. Hackread and FinanceFeeds describe that phase as searches and give no arrest figure.
 
-**The numbers** Eurojust gives about €600 million for the October phase and Europol over €700 million after the second. We found no explanation of how either figure was calculated or over what period, and no victim count.
+**The numbers** Eurojust gives about €600 million for the October phase and Europol over €700 million after the second. We found no explanation of how either figure was calculated or over what period.
 
 **The charges** Eurojust says the nine were arrested on suspicion of money laundering. One search for later coverage found no reports of charges, a trial or a conviction after December 2025. We did not check any court docket.
 
-**The date** We use November 4, 2025, the date of Eurojust's release, as the incident date.
+**The date** We use November 3, 2025, the date of the Paris prosecutor's release, as the incident date. Eurojust's release followed on November 4.

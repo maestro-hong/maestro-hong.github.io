@@ -3,7 +3,7 @@ published: true
 title: "Thirty-one fined after raid on Malaysian scam centre that used AI translation to target victims in Spain"
 slug: johor-ai-translation-scam
 incident_date: 2026-05-14
-updated: 2026-10-30
+updated: 2026-12-05
 category: C
 country: Malaysia
 status: convicted
@@ -12,7 +12,7 @@ detection_path: unknown
 next_check: 2026-12-25
 safeguard: unknown
 safeguard_outcome: unknown
-summary: "Johor police raided a bungalow in Gelang Patah, Malaysia on May 14, 2026 and arrested 35 Chinese nationals running a fake job-offer scam aimed at victims in Spain. Police said the group used AI and prepared language templates to translate between Mandarin, English and Spanish. On May 27, 2026, 31 of them pleaded guilty and were each fined RM3,500."
+summary: "Johor police raided a bungalow in Gelang Patah, Malaysia on May 14, 2026 and arrested 35 Chinese nationals over a fake job-offer scam aimed at victims in Spain. Police said the group used AI and prepared language templates to translate the operators' Mandarin and the victims' Spanish into English. On May 26, 2026, 31 of them pleaded guilty and were each fined RM3,500."
 note_label: "Mechanism"
 note: "Police credit AI with translation only: it let Mandarin-speaking operators target victims in Spain. Nothing in the record suggests it changed the script or the volume."
 query: 'Police raided Gelang Patah bungalow and arrest Chinese nationals over Spain job scam AI translation'
@@ -37,6 +37,16 @@ sources:
     title: "35 Chinese nationals arrested in Johor connected to scam group targeting Spaniards"
     url: "https://mustsharenews.com/chinese-scam-targeting-spaniards/"
     retrieved: 2026-09-17
+  - tier: S
+    outlet: "Kosmo!"
+    title: "31 warga China didenda RM3,500 jadi 'scammer' kerja sambilan"
+    url: "https://www.kosmo.com.my/2026/05/26/31-warga-china-didenda-rm3500-jadi-scammer-kerja-sambilan/"
+    retrieved: 2026-12-05
+  - tier: S
+    outlet: "RTM"
+    title: "31 warga China mengaku bersalah terlibat sindiket penipuan"
+    url: "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/31-warga-china-mengaku-bersalah-terlibat-sindiket-penipuan/"
+    retrieved: 2026-12-05
 ---
 
 ## The operation
@@ -53,7 +63,7 @@ The police chief said the syndicate used AI and prepared language templates to t
 
 ## Court outcome
 
-On May 27, 2026, 31 of the accused pleaded guilty in the Johor Bahru Magistrates' Court and were fined RM3,500 each. All fines were paid in full. Four others remained under investigation pending identity verification.
+On May 26, 2026, 31 of the accused pleaded guilty in the Johor Bahru Magistrates' Court and were fined RM3,500 each. All fines were paid in full. The other four received a discharge not amounting to an acquittal while their identities were checked. Reports said they would be charged again on May 28.
 
 ## The reduced charge
 
@@ -66,5 +76,7 @@ No source explains the change. Our inference is that Section 420 requires proof 
 **Sources** Every report of the raid traces to a single police press conference on May 21, 2026. We have not obtained a police release, charge sheet or court record, so the entry has no primary sources.
 
 **The organiser** A 25-year-old named by police as responsible for organising the syndicate locally was not among those arrested. No later report says he has since been arrested.
+
+**The other four** We found no report of what happened to them on or after May 28.
 
 **The victims** No source gives the number of victims or the total loss.

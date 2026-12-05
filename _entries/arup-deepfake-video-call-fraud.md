@@ -3,7 +3,7 @@ published: true
 title: "Arup confirmed as target of deepfake video fraud in Hong Kong"
 slug: arup-deepfake-video-call-fraud
 incident_date: 2024-02-03
-updated: 2026-11-29
+updated: 2026-12-05
 category: A
 country: Hong Kong
 status: investigating
@@ -94,7 +94,7 @@ The employee then authorised transfers of about HK$200 million to five bank acco
 
 ## The video meeting
 
-The case became public in early February without the company being named. According to AFP, police said the videos had been recorded in advance and involved no dialogue or interaction with the victim. It also reported that everyone else in the meeting was being impersonated.
+The case became public in early February without the company being named. According to AFP, police said the videos had been recorded in advance and involved no dialogue or interaction with the victim. AFP also reported that everyone else in the meeting was being impersonated.
 
 The fullest official account we found is the government's written answer of June 26, 2024, to a question in Hong Kong's Legislative Council. It names no company. However, the date, method and loss it describes match press reporting on the case involving Arup, the British engineering firm. We treat the two accounts as describing the same case. According to the answer, police believed the meeting had been recorded in advance using downloaded public video and audio of the impersonated chief financial officer. Because the meeting was pre-recorded, the answer says, there was no actual interaction with the employee. After giving a payment instruction, the fraudster ended the meeting and carried on by instant message.
 

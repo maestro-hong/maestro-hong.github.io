@@ -3,12 +3,12 @@ published: true
 title: "Prosecutors say a Sydney man used ChatGPT to write code that pulled thousands of restricted court documents"
 slug: sydney-chatgpt-court-registry-scraping
 incident_date: 2026-09-10
-updated: 2026-11-16
+updated: 2026-12-05
 category: F
 country: Australia
 status: charged
 ai_claim_basis: described
-detection_path: unknown
+detection_path: business
 next_check: 2026-12-16
 safeguard: account-security
 safeguard_outcome: bypassed
@@ -20,7 +20,7 @@ sources:
   - tier: S
     outlet: ABC News (Australia)
     title: "Prosecutors allege man used AI to 'scrape' court website, then asked ChatGPT for legal help"
-    url: "https://www.abc.net.au/news/2026-09-10/christopher-duff-to-stand-trial-over-nsw-ai-court-data-breach/107135032"
+    url: "https://www.abc.net.au/news/107135032"
     retrieved: 2026-11-16
   - tier: S
     outlet: Information Age (Australian Computer Society)
@@ -47,6 +47,11 @@ sources:
     title: "NSW Police investigating significant Department of Communities and Justice data breach"
     url: "https://www.cyberdaily.au/security/11904-nsw-police-investigating-significant-department-of-communities-and-justice-data-breach"
     retrieved: 2026-11-16
+  - tier: S
+    outlet: "Information Age (Australian Computer Society)"
+    title: "Man charged over NSW court website data breach"
+    url: "https://ia.acs.org.au/article/2025/man-charged-over-nsw-court-website-data-breach.html"
+    retrieved: 2026-12-05
 ---
 
 ## What happened
@@ -57,7 +62,7 @@ Police said about 9,000 sensitive court files had been downloaded, including app
 
 On April 23, 2025, detectives searched a home in Sydney's east, seized two laptops and arrested a man. He was granted bail at his first court appearance. The conditions included handing in his passport and carrying only a basic phone that could make calls and send texts.
 
-By then police had said the files were accessed between late January and late March 2025.
+Information Age reported that the files were accessed between January 29 and March 20, 2025.
 
 ## The hearing
 
@@ -101,6 +106,6 @@ News outlets have named the accused. We have not found a NSW Police release or c
 
 **The documents** Accounts differ on what was in them. Police and early reports mention apprehended violence orders and affidavits. Information Age also mentions details of minors, attributing that to officials.
 
-**Detection** No report says who found the breach or how.
+**Detection** Information Age reported in April 2025 that police were alerted after unexpected data changes appeared during routine maintenance. It does not say who carried out the maintenance. We read it as detection on the registry's side and code it as business detection.
 
 **Sources** Everything about the hearing comes from news reports. We have not seen a NSW Police release, a charge document or a transcript.

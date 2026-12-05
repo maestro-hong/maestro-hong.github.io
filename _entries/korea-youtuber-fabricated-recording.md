@@ -1,18 +1,18 @@
 ---
 published: true
-title: "YouTuber indicted for defaming actor Kim Soo-hyun with altered messages and an allegedly AI-made recording"
+title: "YouTuber charged with defaming actor Kim Soo-hyun; police allege altered messages and an AI-made recording"
 slug: korea-youtuber-fabricated-recording
 incident_date: 2026-05-26
-updated: 2026-10-29
 category: G
 country: South Korea
 status: charged
 ai_claim_basis: statement
-updated: 2026-11-28
-next_check: 2026-12-28
+detection_path: victim
+updated: 2026-12-05
+next_check: 2026-12-08
 safeguard: unknown
 safeguard_outcome: unknown
-summary: "On June 23, 2026, Seoul prosecutors indicted the YouTuber who runs the channel Garosero Research Institute for defaming actor Kim Soo-hyun. Using altered KakaoTalk screenshots and a voice recording, he had falsely claimed that the actor dated actress Kim Sae-ron when she was a minor. Police concluded that the recording was manipulated with AI; the National Forensic Service could not confirm this, and the indictment does not mention AI. The YouTuber has been detained since May 26, 2026 and is awaiting trial. In October, according to Kim Soo-hyun's agency, police also referred Kim Sae-ron's mother and the family's lawyer to prosecutors."
+summary: "On June 23, 2026, Seoul prosecutors indicted the YouTuber who runs the channel Garosero Research Institute on charges that include defaming actor Kim Soo-hyun. He is accused of using altered KakaoTalk screenshots and a voice recording to claim falsely that the actor dated actress Kim Sae-ron when she was a minor. He denies the charges. Police concluded that the recording was manipulated with AI. The National Forensic Service could not confirm this, and reports say the indictment does not mention AI. In October, according to Kim Soo-hyun's agency, police also referred Kim Sae-ron's mother and the family's lawyer to prosecutors. His trial opened in November. On December 3, the court released him on bail after about six months in custody."
 note_label: "Claim check"
 note: "Police say the recording was manipulated with AI. The National Forensic Service could not determine this, prosecutors' analysts described the voice as played back and re-recorded, and the indictment calls it a manipulated voice file without mentioning AI."
 query: '김새론 녹취 AI 조작 공소장 가로세로연구소 김수현 명예훼손 구속기소'
@@ -29,22 +29,22 @@ sources:
     retrieved: 2026-10-17
   - tier: S
     outlet: Seoul Economic Daily
-    title: "Police Send YouTuber Kim Se-eui to Prosecutors Over Kim Soo-hyun Defamation"
+    title: "Report on the case, 2026-06-04 (headline omitted because it names the accused)"
     url: "https://en.sedaily.com/society/2026/06/04/police-send-youtuber-kim-se-eui-to-prosecutors-over-kim-soo"
     retrieved: 2026-10-17
   - tier: S
     outlet: Seoul Shinmun
-    title: "檢, '김수현 명예훼손 혐의' 김세의 가세연 대표 구속 기소"
+    title: "Report on the case, 2026-06-23 (headline omitted because it names the accused)"
     url: "https://www.seoul.co.kr/news/society/2026/06/23/20260623500254"
     retrieved: 2026-10-17
   - tier: S
     outlet: JTBC (via Daum)
-    title: "[단독] \"김새론 녹취, 따로 녹음해 짜깁기\"…김세의 '조작의 흔적'"
+    title: "Report on the case, 2026-06-26 (headline omitted because it names the accused)"
     url: "https://v.daum.net/v/20260626201729995"
     retrieved: 2026-10-17
   - tier: S
     outlet: The Public
-    title: "[단독] 'AI 조작'이라던 김새론 녹취... 김세의 공소장엔 'AI'가 없다"
+    title: "Report on the case (headline omitted because it names the accused)"
     url: "https://www.thepublic.kr/news/articleView.html?idxno=310987"
     retrieved: 2026-10-17
   - tier: S
@@ -54,12 +54,12 @@ sources:
     retrieved: 2026-10-17
   - tier: S
     outlet: The Asia Business Daily
-    title: "김세의, 정신건강 이유로 보석 호소…검사 \"석방되면 방송할 것\""
+    title: "Report on the case, 2026-10-15 (headline omitted because it names the accused)"
     url: "https://view.asiae.co.kr/article/2026101517243090931"
     retrieved: 2026-10-17
   - tier: S
     outlet: Topstar News
-    title: "[TOP이슈] 김수현, 본격 법적 대응 돌입→조작한 김세의는 공판준비기일서 보석 호소"
+    title: "Report on the case (headline omitted because it names the accused)"
     url: "https://www.topstarnews.net/news/articleView.html?idxno=16248117"
     retrieved: 2026-10-17
   - tier: T
@@ -84,43 +84,58 @@ sources:
     retrieved: 2026-10-29
   - tier: S
     outlet: Star News
-    title: "\"검찰이 '증거 조작' 프레임 씌워\"..김세의 측, 검사에 언성 높이며 보석 신청"
+    title: "Report on the case, 2026-10-28 (headline omitted because it names the accused)"
     url: "https://starnewskorea.com/star/2026/10/28/2026102812381193503"
     retrieved: 2026-10-29
   - tier: S
     outlet: Newspim
-    title: "김수현, 김세의 재판 증인 출석…4시간 30분 비공개 신문 진행"
+    title: "Report on the case, 2026-11-12 (headline omitted because it names the accused)"
     url: "https://www.newspim.com/news/view/20261112000055"
     retrieved: 2026-11-28
   - tier: S
     outlet: Aju Business Daily
-    title: "\"김수현과 맞붙겠다\"던 김세의…법정서 고성만 지르다 허탕"
+    title: "Report on the case, 2026-11-12 (headline omitted because it names the accused)"
     url: "https://www.ajunews.com/view/20261112151649570"
     retrieved: 2026-11-28
   - tier: S
     outlet: The Korea Economic Daily (Hankyung)
-    title: "'가세연' 김세의, 법정서 \"김수현에 직접 질문할래\"·\"불공정해\""
+    title: "Report on the case, 2026-11-12 (headline omitted because it names the accused)"
     url: "https://www.hankyung.com/article/2026111214937"
     retrieved: 2026-11-28
   - tier: S
     outlet: The Herald Business
-    title: "Kim Soo-hyun testifies at Kim Se-eui trial without facing defendant"
+    title: "Report on the case (headline omitted because it names the accused)"
     url: "https://biz.heraldcorp.com/article/10934277"
     retrieved: 2026-11-28
   - tier: S
-    outlet: Dailian
-    title: "김세의, 김수현 직접 신문 요청했지만 불허…혐의는 전면 부인"
-    url: "https://www.dailian.co.kr/news/view/1713844/%EA%B9%80%EC%84%B8-%EA%B9%80%EC%88%98%ED%98%84-%EC%A7%81%EC%A0%91-%EC%8B%A0%EB%AC%B8-%EC%9A%94%EC%B2%AD%ED%96%88%EC%A7%80-%EB%B6%88%ED%97%88-2026"
-    retrieved: 2026-11-28
+    outlet: "Weekly Kyunghyang"
+    title: "Report on the case, 2026-12-03 (headline omitted because it names the accused)"
+    url: "https://weekly.khan.co.kr/article/202612031739001/"
+    retrieved: 2026-12-05
+  - tier: S
+    outlet: "The Korea Economic Daily (Hankyung)"
+    title: "Report on the case, 2026-12-03 (headline omitted because it names the accused)"
+    url: "https://hankyung.com/article/2026120377517"
+    retrieved: 2026-12-05
+  - tier: S
+    outlet: "JoyNews24"
+    title: "Report on the case, 2026-11-11 (headline omitted because it names the accused)"
+    url: "https://www.joynews24.com/view/2025082"
+    retrieved: 2026-12-05
+  - tier: S
+    outlet: "Weekly Kyunghyang"
+    title: "Report on the case, 2026-11-06 (headline omitted because it names the accused)"
+    url: "https://weekly.khan.co.kr/article/202611061208001/"
+    retrieved: 2026-12-05
 ---
 
 ## The allegations
 
-From March to May 2025, the YouTube channel Garosero Research Institute (가로세로연구소, also known as Gaseyeon), run by the YouTuber, claimed that actor Kim Soo-hyun dated actress Kim Sae-ron for six years, starting when she was 15. It also claimed that pressure over a debt contributed to her death. On May 7, 2025, Gaseyeon and the actress's family held a press conference and played what they said was her voice recording.
+From March 2025, the YouTube channel Garosero Research Institute (가로세로연구소, also known as Gaseyeon), run by the YouTuber, claimed that actor Kim Soo-hyun dated actress Kim Sae-ron for six years, starting when she was 15. It also claimed that pressure over a debt contributed to her death. Hankyung reports that the charges cover broadcasts from March to December 2025. On May 7, 2025, Gaseyeon and the actress's family held a press conference and played what they said was her voice recording.
 
 Kim Soo-hyun says the relationship began after Kim Sae-ron became an adult. He filed a criminal complaint and civil suits seeking 12 billion won in damages from the YouTuber and members of the actress's family.
 
-Gangnam Police Station concluded that Kim Soo-hyun did not date Kim Sae-ron while she was a minor. Police found that 11 KakaoTalk screenshots dated 2016 had been edited to add Kim Soo-hyun's name. According to the arrest warrant application, the motive was YouTube revenue. None of this has been tested at trial.
+Gangnam Police Station concluded that Kim Soo-hyun did not date Kim Sae-ron while she was a minor. Police concluded that 11 KakaoTalk screenshots dated 2016 had been edited to add Kim Soo-hyun's name. According to the arrest warrant application, the motive was YouTube revenue. None of this has been tested at trial.
 
 ## The AI claim
 
@@ -132,8 +147,9 @@ Headlines say AI was used to fabricate the recording. The official findings do n
 - **June 2026** JTBC reported that analysts at the Supreme Prosecutors' Office found inconsistencies in the audio, including different frequency bands for the male and female voices, and concluded that a woman's voice may have been played back and re-recorded. The findings do not mention AI.
 - **July 2026** The Public reviewed the indictment, which describes the audio as a "manipulated voice file" and does not use the word "AI". Prosecutors cite traces of abnormal editing, statements the deceased could not have made, and an anonymous sender who refused in-person verification and demanded money.
 - **October 2026** Kim Soo-hyun's agency, Gold Medalist, said a police notice found that material used at the family's press conferences included forged KakaoTalk messages and a voice manipulated with generative AI. The agency's account is the only public version of that notice.
+- **November and December 2026** Some reports on the trial, including Weekly Kyunghyang on November 6, describe him as charged over distributing an AI-manipulated voice. Hankyung reported on December 3 that the AI allegation in the arrest warrant was left out of the indictment. We have not read the indictment.
 
-Only police, directly or through the agency's account, have said AI was used, and only about the voice recording. Police describe the KakaoTalk screenshots as edited, and no source says AI was used to alter them. Under the Network Act, defamation by false facts requires proof that the defendant knew the facts were false. How the file was made is not an element of the offence, so the court may never rule on whether AI was used.
+Among official sources, only police, directly or through the agency's account, have said AI was used, and only about the voice recording. Police describe the KakaoTalk screenshots as edited, and no source says AI was used to alter them. Under the Network Act, defamation by false facts requires proof that the defendant knew the facts were false. How the file was made is not an element of the offence, so the court may never rule on whether AI was used.
 
 ## Criminal charges
 
@@ -143,7 +159,7 @@ In September, the court approved a prosecution request to freeze about 169 milli
 
 ## Others referred to prosecutors
 
-On October 26, 2026, Kim Soo-hyun's agency said Gangnam police had referred Kim Sae-ron's mother, a person who posed as her aunt, and the lawyer who led the family's two press conferences to prosecutors without detaining them. According to the agency, the mother and the person who posed as the aunt face the same Network Act defamation and filmed-material charges as the YouTuber, plus attempted coercion, and the lawyer faces defamation charges under the Criminal Act and the Network Act. The agency said police did not refer Kim Sae-ron's father. Police have not commented publicly, and no one in this group has been charged.
+On October 26, 2026, Kim Soo-hyun's agency said Gangnam police had referred Kim Sae-ron's mother, a person who posed as her aunt, and the lawyer who led the family's two press conferences to prosecutors without detaining them. According to the agency, police referred the mother and the person who posed as the aunt over the same kinds of Network Act defamation and filmed-material allegations that the YouTuber is charged over, plus attempted coercion, and referred the lawyer over defamation allegations under the Criminal Act and the Network Act. The agency said police did not refer Kim Sae-ron's father. Police have not commented publicly, and no one in this group has been charged.
 
 ## Detention and trial
 
@@ -151,15 +167,19 @@ The Seoul Central District Court issued the arrest warrant for the YouTuber on M
 
 The case is before Criminal Panel 26 of the Seoul Central District Court. He asked for a jury trial. On October 15 the court confirmed the case would not be tried by jury. At the second pretrial hearing that day he asked for bail, citing his mental health. Prosecutors opposed bail, saying he would resume broadcasting and further harm the victims. His lawyers have also objected to a forensic examination of his phone carried out without his participation.
 
-At the third pretrial hearing on October 28, his lawyers renewed the bail request. They argued that he was detained partly on allegations of evidence manipulation that prosecutors did not carry into the indictment. Prosecutors replied that the warrant and the indictment are drafted separately. No ruling on bail has been reported.
+At the third pretrial hearing on October 28, his lawyers renewed the bail request. They argued that he was detained partly on allegations of evidence manipulation that prosecutors did not carry into the indictment. Prosecutors replied that the warrant and the indictment are drafted separately.
 
 He denies all the charges and seeks an acquittal. The Public reports that he faces eight other prosecutions.
+
+The trial opened in November. On November 11, Kim Soo-hyun testified as a witness in a closed session that lasted about four and a half hours. The court did not let the YouTuber question the actor directly. JoyNews24 reported that the YouTuber told the court he had filed an analysis by a professor at a Korea University forensic center. According to the report, that analysis concluded that the voice was not made or altered with AI. We have not seen that analysis, and we have found no ruling on it.
+
+On December 3, the court granted bail. Weekly Kyunghyang reports that the conditions include a 50 million won deposit, a restricted residence, an electronic monitoring device and limits on going out at night. He may not contact people connected with the case or leave the country without permission. He had to pledge to attend trial and not to destroy evidence. He is also barred from referring to the case, directly or indirectly, in YouTube or social media broadcasts, interviews or posts. He was expected to attend the hearing on December 7 without being detained.
 
 ## Open
 
 **The method** Whether AI was used remains unconfirmed by any forensic finding or court filing.
 
-**Bail and trial date** No ruling on bail and no trial date have been reported.
+**Later hearings** The next hearing we know of was reported for December 7. We have found no account of any hearing between November 11 and December 3.
 
 **The other referrals** Prosecutors have not said whether they will charge anyone in that group.
 

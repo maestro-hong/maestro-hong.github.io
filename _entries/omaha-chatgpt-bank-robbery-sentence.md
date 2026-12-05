@@ -3,12 +3,12 @@ published: true
 title: "Omaha man gets 121 months for bank robbery that the Justice Department says he planned with ChatGPT"
 slug: omaha-chatgpt-bank-robbery-sentence
 incident_date: 2026-02-10
-updated: 2026-11-21
+updated: 2026-12-05
 category: H
 country: United States
 status: convicted
 ai_claim_basis: described
-detection_path: police
+detection_path: unknown
 next_check: 2027-02-19
 safeguard: provider-safeguards
 safeguard_outcome: unknown
@@ -27,6 +27,16 @@ sources:
     title: "Judge sentences Omaha man convicted of using ChatGPT to plan bank robbery"
     url: "https://www.ketv.com/article/omaha-man-sentenced-used-chatgpt-plan-bank-robbery/73478030"
     retrieved: 2026-11-21
+  - tier: S
+    outlet: "KETV"
+    title: "Omaha police arrest 23-year-old man accused in bank robbery"
+    url: "https://www.ketv.com/article/omaha-police-arrest-bank-robbery-suspect/70314794"
+    retrieved: 2026-12-05
+  - tier: S
+    outlet: "WOWT"
+    title: "Orange sandals led investigators to bank robbery suspect, Omaha Police records show"
+    url: "https://www.wowt.com/2026/02/12/affidavit-reveals-more-details-northwest-omaha-bank-robbery/"
+    retrieved: 2026-12-05
 ---
 
 ## What happened
@@ -34,6 +44,8 @@ sources:
 On February 10, 2026, a man walked into i3Bank on Spaulding Street in Omaha with a black semi-automatic handgun and demanded money from two employees. The Justice Department says he pointed the gun at the tellers and told them he would kill them if they did not comply. He made them empty their drawers and warned them not to include dye packs. He left with about $9,175 in cash. The handgun was never recovered.
 
 Most of the evidence the release cites is ordinary police work: bank surveillance, residential cameras near the bank that captured the vehicle he used, retail records from Westroads Mall and searches of his homes. When officers found him near one of his residences, he ran and dropped banded cash behind him. Police recovered $2,397 of the money. He told officers he had driven the vehicle but denied taking part in the robbery.
+
+KETV reported that he was arrested on February 11, the day after the robbery. WOWT, citing police records, reported that a police crime analysis unit identified him as a possible suspect from surveillance images. Its report does not mention ChatGPT.
 
 ## The ChatGPT claim
 

@@ -3,7 +3,7 @@ published: true
 title: "Man charged after allegedly using AI to pose as a Walmart delivery driver"
 slug: chatham-ai-delivery-fraud
 incident_date: 2026-09-07
-updated: 2026-10-30
+updated: 2026-12-05
 category: A
 country: United States
 status: charged
@@ -12,9 +12,9 @@ detection_path: business
 next_check: 2026-12-21
 safeguard: staff-procedure
 safeguard_outcome: caught
-summary: "Chatham County police arrested a 20-year-old man on September 7, 2026 after he allegedly posed as a delivery driver at a Walmart, using accounts police say he created with AI to make online orders look legitimate. Store loss-prevention staff flagged the pickup and called police. He was charged with criminal attempt to commit a misdemeanour, and bond was set at $1,300. No source says which AI tool was used or how."
+summary: "Chatham County police arrested a 20-year-old man on September 7, 2026 after he allegedly posed as a delivery driver at a Walmart, using accounts police say he created with AI to make online orders look legitimate. Store loss-prevention staff flagged the pickup and called police. He was charged with criminal attempt to commit a misdemeanour, and bond was set at $1,300. No source says which AI tool was used or explains the method."
 note_label: "Claim check"
-note: "Police said he used AI to create fake accounts. No report names the tool or says how it was used. Police issued no news release, so everything comes from interviews."
+note: "Police said he used AI to create fake accounts, and WJCL reports a fake order made with AI. No report names the tool or explains the method. We found no police news release."
 query: 'Chatham County police AI delivery driver Walmart arrest Georgia'
 sources:
   - tier: S
@@ -47,17 +47,22 @@ sources:
     title: "Newsroom (no release located for this case)"
     url: "https://police.chathamcountyga.gov/Media/Newsroom"
     retrieved: 2026-09-19
+  - tier: S
+    outlet: "WJCL"
+    title: "Chatham County police arrest man in AI Walmart delivery scam"
+    url: "https://www.wjcl.com/article/chatham-county-police-arrest-man-ai-powered-scam/73697627"
+    retrieved: 2026-12-05
 ---
 
 ## Allegations
 
-The 20-year-old man allegedly posed as a delivery driver at Walmart and tried to collect a Nintendo Switch and other electronics. Loss-prevention staff flagged the transaction as suspicious and called police. When he refused to leave, an off-duty officer detained him until officers arrived.
+The 20-year-old man allegedly posed as a delivery driver at Walmart and tried to collect a Nintendo Switch and other electronics. Loss-prevention staff flagged the transaction as suspicious and called police. Reports say that when he refused to leave, an off-duty officer detained him until officers arrived.
 
 No items were stolen. He was arrested on September 7, 2026 and charged with criminal attempt to commit a misdemeanour, which one report cites as O.C.G.A. section 16-4-1. Bond was set at $1,300.
 
 ## The AI claim
 
-Police said he used AI to create the accounts. No report names the AI tool, or says how the accounts were created or what was altered to make the orders look legitimate. One report says authorities have not released those details.
+Police said he used AI to create the accounts. WJCL also reports that, according to police, he used AI to create a fraudulent order that appeared to come from the Spark Driver delivery platform. No report we read names the AI tool or says how the accounts or the order were made. One report says authorities have not released those details.
 
 ## What the police chief said
 
@@ -65,6 +70,6 @@ Chief Jeff Hadley said it was the department's first criminal investigation invo
 
 ## Open
 
-**No agency document** The Chatham County Police Department has not issued a news release about this case.
+**No agency document** We found no Chatham County Police Department news release about this case.
 
-**No value** No source states the total amount of merchandise involved.
+**Value** WJCL's summary line puts the merchandise at nearly $1,000. We do not know who gave the figure.

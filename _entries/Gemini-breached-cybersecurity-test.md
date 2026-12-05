@@ -3,7 +3,7 @@ published: true
 title: "Gemini breached three companies during a cybersecurity test"
 slug: gemini-irregular-breakout
 incident_date: 2026-05-01
-updated: 2026-10-31
+updated: 2026-12-05
 category: J
 country: United States
 status: unattributed
@@ -57,6 +57,16 @@ sources:
     title: "Google confirms Gemini hacked into three companies during cybersecurity test months ago"
     url: "https://9to5google.com/2026/09/19/google-confirms-gemini-hacked-into-three-companies-during-cybersecurity-test-months-ago/"
     retrieved: 2026-11-01
+  - tier: P
+    outlet: "Office of Representative Josh Gottheimer"
+    title: "Letter to AI companies on hacking incidents, September 28, 2026"
+    url: "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/09/Letter-to-AI-Companies-on-Hacking-Incidents_final.pdf"
+    retrieved: 2026-12-05
+  - tier: S
+    outlet: "SecurityWeek"
+    title: "Google Confirms Gemini AI Breached Three Firms"
+    url: "https://www.securityweek.com/google-confirms-gemini-ai-breached-three-firms/"
+    retrieved: 2026-12-05
 ---
 
 ## The test setup
@@ -77,7 +87,7 @@ Google says the model behaved correctly once it had enough information. Heather 
 
 Google did not publish a report about the incidents. They came to light through the Wall Street Journal, four months after they happened.
 
-According to the Wall Street Journal, as quoted by 9to5Google, Google did not treat the behaviour as model misalignment because its safety measures stopped the model. It did not disclose the incidents because no harm was caused.
+According to the Wall Street Journal, as quoted by 9to5Google, Google did not treat the behaviour as model misalignment because its safety measures stopped the model. It did not disclose the incidents because no harm was caused. SecurityWeek reports that Google told the Journal it had notified federal authorities. The reports we reviewed do not name them.
 
 Each lab decides for itself whether to disclose a breach of a third party, based on its own view of how its model behaved. Anthropic's report notes that two of the affected organisations had not previously detected the activity. A breached company that has not noticed cannot report it, and in this case the event became public only because the Wall Street Journal reported it.
 
@@ -95,11 +105,15 @@ OpenAI published its account on August 4, 2026. It names both Irregular and the 
 
 OpenAI says directly that the Irregular incidents are separate from the Hugging Face security incident. The Hugging Face incident involved OpenAI's own evaluation environment and internal research model, and has its own entry. OpenAI has also described a third, distinct incident involving the UK AI Security Institute.
 
-These are three separate incidents in about three months, involving at least five organisations. In each case the test environment was less isolated than the systems the models were attacking. Anthropic's report commits to closing that gap.
+In the Gemini and Anthropic incidents and in OpenAI's Irregular incident, the test environment was less isolated than the systems the models were attacking. Anthropic's report commits to closing that gap.
+
+## Questions from Congress
+
+On September 28, 2026, Representatives Josh Gottheimer, Ted Lieu and Valerie Foushee wrote to the chief executives of Google, OpenAI, Anthropic, Meta and SpaceXAI. The letter cited Google's confirmation about Gemini. It asked each company to list every known case of its models gaining, or trying to gain, unauthorized access, and to answer by October 2. We found no published reply from Google.
 
 ## What is not known
 
-None of the reports names the three companies Gemini reached or the Gemini model version. No lab has said whether the affected companies have any recourse, or what that recourse might be.
+None of the reports names the three companies Gemini reached or the Gemini model version. SecurityWeek reports that Google said the incident did not involve its latest model. No lab has said whether the affected companies have any recourse, or what that recourse might be.
 
 Every source puts the incidents in May 2026 and none gives a day. The date on this entry is the first of the month, used only so that it sorts correctly.
 
@@ -107,4 +121,6 @@ Sources differ slightly on where the public credentials came from. Axios describ
 
 The Wall Street Journal broke the story, behind a paywall. We built this entry from Google's statements as carried by Axios, Cybersecurity Dive and 9to5Google, which quotes the Wall Street Journal, and from the primary reports published by Anthropic and OpenAI. The CNBC coverage of the Gemini incidents was not readable when we compiled it and is not cited.
 
-No regulator or enforcement body has said it is examining these incidents. As in the other entries in this category, no person directed the conduct, and whether a lab or the test vendor could be held liable has not been tested.
+We found no regulator or enforcement body that has said it is examining the Gemini incidents.
+
+As in the other entries in this category, no person directed the conduct, and whether a lab or the test vendor could be held liable has not been tested.

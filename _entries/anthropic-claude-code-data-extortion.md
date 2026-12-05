@@ -3,7 +3,7 @@ published: true
 title: "Anthropic says one attacker used Claude Code to target at least 17 organisations for extortion"
 slug: anthropic-claude-code-data-extortion
 incident_date: 2025-08-27
-updated: 2026-11-18
+updated: 2026-12-05
 category: F
 country: Unknown
 status: platform
@@ -20,8 +20,8 @@ sources:
   - tier: P
     outlet: Anthropic
     title: "Threat Intelligence Report: August 2025"
-    url: "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf"
-    retrieved: 2026-11-18
+    url: "https://assets.claude.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf"
+    retrieved: 2026-12-05
   - tier: P
     outlet: Anthropic
     title: "Detecting and countering misuse of AI: August 2025"

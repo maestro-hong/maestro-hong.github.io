@@ -1,9 +1,9 @@
 ---
 published: true
-title: "Stuart man charged under Florida's generated-image law"
+title: "Stuart man charged over AI-generated child abuse material"
 slug: stuart-generated-csam-charges
 incident_date: 2026-09-25
-updated: 2026-10-30
+updated: 2026-12-05
 category: D
 country: United States
 status: charged
@@ -52,11 +52,6 @@ sources:
     title: "Martin County man faces 20 counts of possession of AI-generated child porn"
     url: https://www.wptv.com/news/treasure-coast/region-martin-county/martin-county-man-faces-20-counts-of-possession-of-ai-generated-child-porn
     retrieved: 2026-09-27
-  - tier: S
-    outlet: NBC 6 South Florida
-    title: "Florida man charged with having AI-generated child porn"
-    url: https://www.nbcmiami.com/news/local/florida-man-charged-with-having-1000-ai-generated-images-of-child-porn/3545848/
-    retrieved: 2026-09-27
   - tier: T
     outlet: Hoodline
     title: "Stuart man, 28, out on bond after arrest tied to AI child sex abuse images"
@@ -67,31 +62,36 @@ sources:
     title: "Stuart man arrested in AI-generated child abuse case"
     url: https://politixia.com/2026/09/26/stuart-man-arrested-in-ai-generated-child-abuse-case/
     retrieved: 2026-09-27
+  - tier: P
+    outlet: "Laws of Florida"
+    title: "Chapter 2026-20, Committee Substitute for House Bill No. 1159"
+    url: "http://laws.flrules.org/2026/20"
+    retrieved: 2026-12-05
 ---
 
 ## Incident
 
 Stuart police announced in late September 2026 that they had arrested Daniel Perez, 28, of Stuart, Florida. The charges concern possessing and viewing child sexual abuse material produced with AI. He was released on bond and no trial date has been reported.
 
-In its statement, the department said that "as technology changes, so do the ways people use it to exploit children and the use of AI does not make this kind of conduct any less serious or criminal."
+In a statement quoted by CBS12, the department said: "As technology continues to change, so do the ways people can use it to exploit children." It also said that use of AI "does not make this type of conduct any less serious or any less criminal."
 
 ## Florida's AI law
 
 To convict under s. 827.071 for material that was created, altered or modified digitally, the state must show it depicts an identifiable minor: a real child recognisable by face or another distinguishing feature. Prosecutors do not have to prove who the child is.
 
-The statute applies to edited photographs of real children but does not work for an image of a child who never existed. In 2024 the legislature therefore passed a parallel offence (s. 827.072) titled 'generated child pornography'. It covers any image created or modified by computer-generated means to portray a fictitious person whom a reasonable person would regard as a real person under 18 engaged in sexual conduct, and prosecutors need not show that a real child was involved. Possession or intentional viewing is a third-degree felony; intentional creation is a second-degree felony.
+The statute applies to edited photographs of real children but does not work for an image of a child who never existed. In 2024 the legislature therefore passed a parallel offence (s. 827.072), then titled 'generated child pornography'. It covers any image created or modified by computer-generated means to portray a fictitious person whom a reasonable person would regard as a real person under 18 engaged in sexual conduct, and prosecutors need not show that a real child was involved. Possession or intentional viewing is a third-degree felony. Intentional creation was also a third-degree felony under the 2024 law. A 2026 law (ch. 2026-20), in force since July 1, 2026, made creation a second-degree felony and added a second-degree offence of transmitting such material. It also renamed the material "generated child sexual abuse material." Which version applies depends on the offence dates, which have not been reported.
 
 ## How counts work
 
 Each image possessed, controlled or viewed is counted as a separate offence under s. 827.072, so the number of counts reflects how many files a prosecutor chooses to charge.
 
-In February 2025, Martin County Sheriff's Office arrested Leonel Alvarado-Lizano, 29, on 20 counts in what was reported at the time as the first case in the county under the new statute. NBC 6 South Florida reported about 1,000 images in that case, far more than the 20 counts charged.
+In February 2025, Martin County Sheriff's Office arrested Leonel Alvarado-Lizano, 29, on 20 counts in what was reported at the time as the first case in the county under the new statute.
 
 ## How the incident surfaced
 
-According to the report, a technology platform's own safety systems flagged an account and the platform alerted the National Center for Missing and Exploited Children. NCMEC sent a cybertip to the local police department, which then sought a search warrant.
+According to a single aggregator report, a technology platform's own safety systems flagged an account and the platform alerted the National Center for Missing and Exploited Children. NCMEC sent a cybertip to the local police department, which then sought a search warrant.
 
-NCMEC received 21.3 million CyberTipline reports in 2025, containing more than 61.8 million suspect files. More than 1.5 million of those reports indicated some connection between AI and child sexual exploitation.
+NCMEC received 21.3 million CyberTipline reports in 2025, containing more than 61.8 million suspect files. More than 1.5 million of those reports indicated some connection between generative AI and child sexual exploitation. NCMEC said 1.1 million of them came from Amazon AI Services and contained no actionable information.
 
 ## From referral to arrest
 
@@ -101,7 +101,7 @@ If the reported dates are correct, the tip reached Stuart police in February 202
 
 As a standing rule for this category, we do not describe the material, how it was produced or the tools used.
 
-Mr. Perez and Mr. Alvarado-Lizano are named because law enforcement agencies named them publicly. Neither has been convicted. The referral chain and the February and April dates come from a single aggregator; the TV stations that covered the arrest did not report them. We have kept them, with that caveat, because the referral chain is central to this case.
+Mr. Perez and Mr. Alvarado-Lizano are named because law enforcement agencies named them publicly. We have found no report that either has been convicted. The referral chain and the February and April dates come from a single aggregator; the TV stations that covered the arrest did not report them. We have kept them, with that caveat, because the referral chain is central to this case.
 
 ## Open
 

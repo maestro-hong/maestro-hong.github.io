@@ -3,7 +3,7 @@ published: true
 title: "Man who fooled a judge with an AI-forged bank certificate gets seven years in South Korea"
 slug: busan-ai-forged-bank-certificate
 incident_date: 2026-02-11
-updated: 2026-11-21
+updated: 2026-12-05
 category: B
 country: South Korea
 status: convicted
@@ -78,7 +78,7 @@ sources:
     url: "https://www.dlnews.com/articles/people-culture/bogus-crypto-hotshot-dupes-court-with-ai-transaction-records/"
     retrieved: 2026-11-14
   - tier: S
-    outlet: JoongAng Korea Daily (미주중앙일보)
+    outlet: Korea Daily (미주중앙일보)
     title: "Verdict report, Busan District Court Eastern Branch, 12 November 2026"
     url: "https://www.koreadaily.com/article/20261112024643841"
     retrieved: 2026-11-21
@@ -120,11 +120,9 @@ On November 12, 2026, Judge Noh Haeng-nam of the Busan District Court's Eastern 
 
 Under the Criminal Act, fraud carries up to 10 years in prison and forging a private document up to five. Forging an official document carries up to 10 years, with no option of a fine.
 
-JoongAng Korea Daily's report of the verdict lists the counts as fraud and forgery of private documents "and others". It names the balance certificate and a financial transaction confirmation as the private documents. It also says he forged and used a notice of non-prosecution, which is a public document. It does not name obstruction.
-
 ## The obstruction charge
 
-Coverage of the sentencing, including JoongAng Korea Daily's report of 12 November, lists the charges as "fraud, forgery of private documents and others". None of it names obstruction, so whether he was convicted of it is still unknown.
+Coverage of the sentencing lists the charges as "fraud, forgery of private documents and others". The Korea Daily's report of November 12 names the balance certificate and a financial transaction confirmation as the private documents. It also says he forged and used a notice of non-prosecution, which is a public document. None of the coverage names obstruction, so whether he was convicted of it is still unknown.
 
 A 2003 Supreme Court ruling makes the charge hard to prove. It held that a suspect does not commit obstruction simply by lying or handing over false evidence. Investigators are expected to test what they are given. The offence is made out only when the evidence was fabricated so thoroughly that a careful investigation would still have reached the wrong conclusion.
 
@@ -150,6 +148,6 @@ No report names the defendant. We have not seen the indictment or the judgment.
 
 **Appeal** The seven-day window ran until about November 19, 2026. No appeal appeared in the reports we found as of November 21, 2026. We have not checked court records.
 
-**The judgment** JoongAng Korea Daily lists forgery of a public document (the non-prosecution notice) among the counts. Whether the conviction covers obstruction is still unknown. We have not seen the judgment.
+**The judgment** We have not seen it. Whether the conviction covers obstruction or a separate public-document count is unknown.
 
 **Court procedure** No report says whether the court has changed how it checks documents submitted at detention hearings.

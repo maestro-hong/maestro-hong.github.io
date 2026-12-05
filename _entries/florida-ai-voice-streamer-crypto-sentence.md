@@ -1,9 +1,9 @@
 ---
 published: true
-title: "Florida man sentenced to 47 months in a cryptocurrency fraud case that the Justice Department says involved an AI-generated voice"
+title: "Florida man gets 47 months in crypto fraud that DOJ says used an AI voice"
 slug: florida-ai-voice-streamer-crypto-sentence
 incident_date: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-05
 category: A
 country: United States
 status: convicted
@@ -27,6 +27,11 @@ sources:
     title: "Port St. Lucie man sentenced to nearly 4 years in $260K AI cryptocurrency fraud scheme"
     url: "https://www.wflx.com/2026/11/24/port-st-lucie-man-sentenced-nearly-4-years-260k-ai-cryptocurrency-fraud-scheme/"
     retrieved: 2026-11-24
+  - tier: S
+    outlet: "WPBF"
+    title: "Port St. Lucie man sentenced to 47 months in AI impersonation case"
+    url: "https://www.wpbf.com/article/port-st-lucie-man-sentenced-47-months-ai-impersonation/74544997"
+    retrieved: 2026-12-05
 ---
 
 ## What happened
@@ -49,4 +54,4 @@ The release says Sanchez executed agreements using the streamer's identity and s
 
 **The safeguard** Nothing in the release says whether the organizers tried to check with the streamer.
 
-**The date** Our incident date is November 24, 2026, the day of the release. We found no earlier Justice Department release on the charges or the plea.
+**The date** Our incident date is November 24, 2026, the day of the release. We found no earlier Justice Department release on the charges or the plea. WPBF reports that Sanchez was indicted on April 9 and pleaded guilty on September 1. The release gives no sentencing date. WPBF puts it on November 17.

@@ -1,9 +1,9 @@
 ---
 published: true
-title: "Pennsylvania man who prosecutors say took advice from an AI chatbot gets 46 months for stalking 11 women"
+title: "Stalker said to have taken AI chatbot advice gets 46 months"
 slug: whitehall-chatbot-stalking-sentence
 incident_date: 2025-12-02
-updated: 2026-11-21
+updated: 2026-12-05
 category: H
 country: United States
 status: convicted
@@ -73,7 +73,7 @@ The U.S. Attorney's Office names Dadig in its releases, so we do too. We name no
 
 **The indictment** The copy on justice.gov is a scanned PDF with no searchable text, and only the page headers (case 2:25-cr-00289-MJH) can be read. The March release says the indictment contains the claim, so we coded the basis "described". If the indictment's own text confirms it, the basis becomes "court". Whether the plea or sentencing papers repeat the claim is unknown.
 
-**The provider** Nothing we read says whether OpenAI detected Dadig's ChatGPT account, reported it to authorities or refused any of his requests.
+**The provider** Nothing we read says whether OpenAI detected Dadig's ChatGPT account, reported it to authorities or refused any of his requests. Court Watch reported that OpenAI did not immediately respond to 404 Media's request for comment.
 
 **The appeal** The 14-day deadline to appeal (Fed. R. App. P. 4(b)) ran out in early November if judgment was entered on the sentencing date. We have not checked the court docket for a notice of appeal.
 

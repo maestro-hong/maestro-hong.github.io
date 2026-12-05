@@ -3,7 +3,7 @@ published: true
 title: "Ukrainian man pleads guilty in New York to running OnlyFake, a fake-ID site reported to use AI"
 slug: onlyfake-fake-id-guilty-plea
 incident_date: 2026-02-26
-updated: 2026-11-19
+updated: 2026-12-05
 category: B
 country: United States
 status: convicted
@@ -14,7 +14,7 @@ safeguard: identity-check
 safeguard_outcome: unknown
 summary: "In February 2026 Yurii Nazarenko, a Ukrainian national extradited from Romania, pleaded guilty in Manhattan federal court to running OnlyFake, a site that sold more than 10,000 digital images of fake IDs. Prosecutors say the images were meant to get past identity checks at banks and crypto exchanges. The Justice Department does not mention AI. That link comes from news coverage and from Nazarenko's interview with 404 Media. dev.ua, citing 404 Media, reports he was sentenced in June to time served."
 note_label: "Claim check"
-note: "Only the press and Nazarenko himself tie this case to AI. The sentence rests on a single report."
+note: "Only the press and Nazarenko himself tie this case to AI. His reported prison term rests on 404 Media's reporting. We have seen no court record."
 query: 'OnlyFake Nazarenko pleads guilty SDNY fake IDs AI 404 Media sentenced time served'
 sources:
   - tier: P
@@ -64,7 +64,7 @@ BleepingComputer called OnlyFake "AI-powered" but did not say how the images wer
 
 ## The sentence
 
-Sentencing was set for June 26, 2026. dev.ua, again summarising 404 Media, reports that the court imposed time served, about a year in custody, and that immigration officers then held him and deported him. We found no record of the sentence from the Justice Department or on the court docket.
+Sentencing was set for June 26, 2026. dev.ua, again summarising 404 Media, reports that the court imposed time served, about a year in custody, and that immigration officers then held him and deported him. 404 Media's free excerpt also says he spent about a year in prison and then months in immigration detention. We found no record of the sentence from the Justice Department or a court.
 
 ## Open
 

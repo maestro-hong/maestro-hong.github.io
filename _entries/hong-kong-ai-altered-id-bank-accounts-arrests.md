@@ -3,7 +3,7 @@ published: true
 title: "Hong Kong police arrest 22 individuals over bank accounts opened with allegedly AI-altered ID photos"
 slug: hong-kong-ai-altered-id-bank-accounts-arrests
 incident_date: 2025-10-10
-updated: 2026-12-01
+updated: 2026-12-05
 category: B
 country: Hong Kong
 status: investigating
@@ -12,7 +12,7 @@ detection_path: unknown
 next_check: 2027-03-01
 safeguard: identity-check
 safeguard_outcome: bypassed
-summary: "Hong Kong police announced on October 10, 2025 that they had arrested 22 people over a scheme, found in August 2025, to open bank accounts in other people's names. Police say the group altered the photos on lost identity cards, in part with AI face swapping and sent the cards with selfies to pass online identity checks. Nineteen of 23 applications succeeded, and the accounts were used to apply for loans and credit cards in the cardholders' names."
+summary: "Hong Kong police announced on October 10, 2025 that they had arrested 22 people over a scheme, found in August 2025, to open bank accounts in other people's names. Police say the group altered the photos on lost identity cards, in part with AI face swapping, and sent the cards with selfies to pass online identity checks. Nineteen of 23 applications succeeded, and the accounts were used to apply for loans and credit cards in the cardholders' names."
 note_label: "Numbers check"
 note: "The HK$190 million is what police suspect the 18 stooge accounts handled in a year. No source says how much came from the 19 accounts opened with altered IDs, which were used to apply for about HK$220,000 in loans and cards."
 query: 'info.gov.hk SILVERHALL deepfake lost identity cards bank accounts; 銀殿行動 AI 換臉 報失身份證 開戶'
@@ -46,11 +46,11 @@ sources:
 
 ## What happened
 
-Police announced on October 10, 2025 that they had arrested 22 people, aged 19 to 76, on suspicion of conspiracy to defraud and money laundering. Two were masterminds, five were core members and 15 held stooge accounts. Stooge accounts are accounts whose holders let a syndicate move money through them. Some had triad links.
+Police announced on October 10, 2025 that they had arrested 22 people, aged 19 to 76, on suspicion of conspiracy to defraud and money laundering. Police described two as masterminds, five as core members and 15 as holders of stooge accounts. Stooge accounts are accounts whose holders let a syndicate move money through them. Police said some had triad links.
 
 Police say the group worked from September 2024 to April 2025. It sent 23 online account applications to seven banks and stored-value payment providers, and 19 passed identity verification. The accounts were then used to apply for loans and credit cards worth about HK$220,000.
 
-The proceeds went to 18 stooge accounts. Police linked them to at least 14 local fraud cases, including phone and investment scams, with losses of HK$1.68 million. Between October 2024 and September 2025 the same accounts handled more than HK$190 million in suspected crime money. Police are still tracing where that money came from. HK01 says police found the misuse in August 2025, when someone was using other people's ID cards to apply for bank accounts and online loans.
+Police say the proceeds went to 18 stooge accounts. Police linked them to at least 14 local fraud cases, including phone and investment scams, with losses of HK$1.68 million. Between October 2024 and September 2025 the same accounts handled more than HK$190 million in suspected crime money. Police are still tracing where that money came from. HK01 says police found the misuse in August 2025, when someone was using other people's ID cards to apply for bank accounts and online loans.
 
 ## The AI claim
 

@@ -3,7 +3,7 @@ published: true
 title: "Three Taiwanese women arrested in Tokyo over investment fraud that used an AI-made celebrity video"
 slug: tokyo-ai-video-investment-fraud
 incident_date: 2026-06-23
-updated: 2026-11-19
+updated: 2026-12-05
 category: E
 country: Japan
 status: charged
@@ -59,7 +59,7 @@ sources:
     retrieved: 2026-11-12
   - tier: S
     outlet: FTNN
-    title: "29歲台女赴日當車手被逮！名字、長相全曝光 用「AI造假投資」狠騙8旬婦1882萬"
+    title: "Report on the Tokyo arrests (headline omitted because it refers to a suspect's name)"
     url: "https://www.ftnn.com.tw/news/560948"
     retrieved: 2026-11-12
   - tier: S
@@ -75,7 +75,7 @@ In 2025, a woman in her 80s living in Tokyo's Chiyoda Ward came across a YouTube
 
 "Using our AI system, we guarantee to exceed last year's revenue," one message in the chat said. Another promised a 600% profit. She was later put in touch with a person claiming to work for a real American investment firm, who told her how to pay.
 
-She paid in cash. According to Fuji News Network, she handed money to collectors on seven occasions. The collectors came to her apartment building. Reports citing the Nikkei say they showed fake identification and communicated with her through a translation app on a smartphone. Those reports put her total loss at about ¥95 million; other outlets say nearly ¥100 million.
+She paid at least some of the money in cash. According to Fuji News Network, she handed money to collectors on seven occasions. The collectors came to her apartment building. Reports citing the Nikkei say they showed fake identification and communicated with her through a translation app on a smartphone. Those reports put her total loss at about ¥95 million; other outlets say nearly ¥100 million.
 
 When the people she had been dealing with stopped responding, the matter was reported to Kanda Police Station. One report says the woman went to the police herself, while another says her family noticed first.
 
@@ -107,7 +107,7 @@ The "AI system" in the chat messages was part of the sales pitch, and nothing in
 
 The first woman is suspected of collecting ¥5 million and the other two ¥17 million. It is not clear whether those amounts overlap, so the total is between ¥17 million and ¥22 million. That leaves at least ¥73 million of the ¥95 million unaccounted for.
 
-Because the victim paid in cash, there are no bank transfers to trace. The people who made the video, ran the chat group and directed the collectors have not been publicly identified.
+A report citing the Nikkei says victims were told to hand over cash or send money to a bank account. It is not reported how much of this victim's loss, if any, went by transfer. The people who made the video, ran the chat group and directed the collectors have not been publicly identified.
 
 ## The national picture
 

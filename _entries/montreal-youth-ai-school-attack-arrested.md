@@ -3,16 +3,16 @@ published: true
 title: "Montreal minor arrested over alleged AI-assisted school attack plan"
 slug: montreal-minor-ai-school-attack
 incident_date: 2026-08-21
-updated: 2026-10-30
+updated: 2026-12-05
 category: H
 country: Canada
 status: investigating
 ai_claim_basis: statement
 detection_path: referral
 next_check: 2026-12-28
-safeguard: provider-safeguards
+safeguard: unknown
 safeguard_outcome: unknown
-summary: "The RCMP arrested a Montreal minor at his home on August 21, 2026, a few weeks after the FBI shared intelligence that he was planning an attack on a school in the city. Police allege he used AI while potentially planning the attack and posted threats on Telegram against several groups, which an RCMP spokesperson identified as Muslim, Haitian and 2SLGBTQ+ communities. He has not been charged; the RCMP is seeking a terrorism peace bond, and a youth court judge released him on conditions the next day."
+summary: "The RCMP arrested a Montreal minor at his home on August 21, 2026, a few weeks after the FBI shared intelligence that he was planning an attack on a school in the city. Police allege he used AI while potentially planning the attack and posted threats on Telegram against several groups, which an RCMP spokesperson identified as Muslim, Haitian and 2SLGBTQ+ communities. No charge had been reported when we last checked; the RCMP is seeking a terrorism peace bond, and a youth court judge released him on conditions the next day."
 note_label: "Claim check"
 note: "AI is mentioned in only one sentence of the RCMP release. No report names the tool, says what he asked it or what it returned, or whether it supplied anything an ordinary search would not."
 query: 'site:rcmp.ca "artificial intelligence" terrorism minor Montréal; GRC adolescent intelligence artificielle attentat école Telegram'
@@ -36,11 +36,6 @@ sources:
     outlet: Royal Canadian Mounted Police
     title: "Five-Eyes Insights: Young people and violent extremism, a call for collective action"
     url: "https://rcmp.ca/en/corporate-information/publications-and-manuals/five-eyes-insights-young-people-and-violent-extremism-call-collective-action"
-    retrieved: 2026-09-25
-  - tier: P
-    outlet: OpenAI
-    title: "Helping people when they need it most"
-    url: "https://openai.com/index/helping-people-when-they-need-it-most/"
     retrieved: 2026-09-25
   - tier: S
     outlet: CBC News
@@ -79,7 +74,7 @@ sources:
     retrieved: 2026-09-25
   - tier: S
     outlet: The Globe and Mail
-    title: "RCMP charge Montreal minor with terrorism offences involving Islamic State"
+    title: "Report on a separate, earlier case, quoting Dr. Rousseau (headline not reproduced)"
     url: "https://www.theglobeandmail.com/canada/article-montreal-minor-terrorism-charges-islamic-state-rcmp/"
     retrieved: 2026-10-30
 ---
@@ -94,7 +89,7 @@ few weeks earlier in response to intelligence shared by the FBI.
 According to the RCMP release, investigators had reasonable grounds to fear
 he might commit crimes related to violent extremism. He is alleged to have been planning an attack at a school in Montreal, to have used artificial intelligence while potentially planning it, and to have posted threatening messages on Telegram targeting various groups.
 
-An RCMP spokesperson told reporters the groups included Muslim, Haitian and 2SLGBTQ+ communities and told Radio-Canada that the youth identified with neo-Nazi and accelerationist movements and with nihilism. Accelerationism holds that society's collapse should be hastened by inflaming political, racial and social tensions. Investigators searched the residence for electronic devices. He has not been charged, and the RCMP says charges may be laid later. None of the allegations has been tested in court.
+An RCMP spokesperson told reporters the groups included Muslim, Haitian and 2SLGBTQ+ communities and told Radio-Canada that the youth identified with neo-Nazi and accelerationist movements and with nihilism. Accelerationism holds that society's collapse should be hastened by inflaming political, racial and social tensions. Investigators searched the residence for electronic devices. We have found no report of a charge, and the RCMP said charges may be laid later. None of the allegations has been tested in court.
 
 ## Peace bond
 
@@ -114,21 +109,18 @@ and not possess any weapons. His next appearance was set for September 3, 2026.
 
 No report names the AI tool, model or service.
 
-As in the Chatham County delivery case and the Toronto retail fraud, AI comes up in a single sentence from police. We would not expect police to describe the method while a terrorism case is open. There is no way to check the claim independently, so it stands as an allegation.
+As in the Toronto retail fraud, police mention AI without saying what it did. We would not expect police to describe the method while a terrorism case is open. There is no way to check the claim independently, so it stands as an allegation.
 
 ## How the case surfaced
 
-In interviews, the RCMP added that the operators of the online platforms the youth used cooperated with investigators.
-
-OpenAI has published a policy of referring conversations to law enforcement when human reviewers find an imminent threat of serious physical harm to others. No source connects any provider's
-referral to this case. In the [Boulder County case](/entry/72-year-old-man-charged-ai-child-image/), the record shows how the platform's report reached police.
+The investigation began after the FBI shared intelligence. In interviews, the RCMP also said that the operators of the online platforms the youth used cooperated with investigators.
 
 ## The wider caseload
 
 Canadian agencies have been warning about minors involved in terrorism for more than two years. The RCMP and its Five Eyes counterparts published a paper in 2024 
 arguing that radicalised minors can pose the same credible
-threat as adults. CSIS data reported by Canadian Affairs put nearly one in ten
-terrorism cases as involving at least one person under 18 and the same
+threat as adults. According to CSIS data reported by Canadian Affairs, nearly one in ten
+terrorism cases involved at least one person under 18. The same
 report cites RCMP figures of six minors arrested on terrorism-related offences
 between April 2023 and March 2024. We have not checked the underlying figures.
 
@@ -143,7 +135,7 @@ The Youth Criminal Justice Act prohibits publishing anything that would identify
 
 ## Open
 
-**No charge** The youth remains uncharged although the RCMP states charges may follow.
+**No charge** We have found no report of a charge. The RCMP said charges may follow.
 
 **The origin** Neither the source of the FBI's intelligence nor the platforms that cooperated with the authorities have been identified.
 
