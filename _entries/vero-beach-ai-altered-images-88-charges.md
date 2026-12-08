@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 title: "Vero Beach man faces 88 charges over AI-altered sexual images of six women, police say"
 slug: vero-beach-ai-altered-images-88-charges
 incident_date: 2026-09-02
