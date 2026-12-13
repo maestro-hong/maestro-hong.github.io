@@ -83,7 +83,7 @@ sources:
     url: "https://www.koreadaily.com/article/20261112024643841"
     retrieved: 2026-11-21
   - tier: S
-    outlet: "Nate News (publisher to be confirmed)"
+    outlet: "Nate News"
     title: "AI 가짜 서류로 판사 속인 사기꾼 1심서 징역 7년"
     url: "https://m.news.nate.com/view/20261113n00534"
     retrieved: 2026-12-12
@@ -113,7 +113,7 @@ Prosecutors said he used "the image-generation function of AI" to forge material
 
 Chosun Biz reports that he uploaded a genuine balance certificate to an AI platform and asked it to change the balance. If that is right, the document the judge saw was a real certificate with one number altered.
 
-Sentencing coverage attributes three documents to AI: the exam certificate, the cryptocurrency and deposit records, and the balance certificate. How the transaction confirmation and the non-prosecution notice were made is not reported.
+Sentencing coverage attributes the exam certificate, the cryptocurrency and deposit records and the balance certificate to AI, and at least one report adds the non-prosecution notice. How the transaction confirmation was made is not clear.
 
 None of the Korean reports we read names the platform. DL News says he "reportedly used ChatGPT", citing Yonhap, but we could not find that detail in the Korean coverage.
 
@@ -123,7 +123,7 @@ He was indicted for fraud, forging private documents and using forged documents.
 
 On November 12, 2026, Judge Noh Haeng-nam of the Busan District Court's Eastern Branch sentenced him to seven years in prison. Prosecutors had asked for six. The judge said the man had forged official and private documents alike to protect himself, and called the crimes "extremely dangerous". The method was dangerous enough to justify a sentence above the prosecution's request, the judge said, adding that the victims had not been repaid and had not forgiven him.
 
-Under the Criminal Act, fraud carries up to 10 years in prison and forging a private document up to five. Forging an official document carries up to 10 years, with no option of a fine.
+Under the Criminal Act, fraud carried up to 10 years in prison before an amendment dated December 23, 2025 raised the maximum to 20. His conduct spans that date, and we do not know which version the court applied. Forging a private document carries up to five years.
 
 ## The obstruction charge
 

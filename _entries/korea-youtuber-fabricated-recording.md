@@ -138,11 +138,6 @@ sources:
     url: "https://www.imaeil.com/page/view/2026120717000621921"
     retrieved: 2026-12-08
   - tier: S
-    outlet: Weekly Kyunghyang
-    title: "보석 석방 김세의 구치소로 유턴?‥공소청, '쯔양 사건' 구속영장 발부 요청"
-    url: "https://weekly.khan.co.kr/article/202612071712011"
-    retrieved: 2026-12-10
-  - tier: S
     outlet: Sports Kyunghyang
     title: "'김수현 명예훼손' 김세의, 불구속 재판 유지···법원 \"구속 사유, 충분히 소명됐다고 보기 어려워\""
     url: "https://sports.khan.co.kr/article/202612102109003/"
@@ -179,10 +174,10 @@ Headlines say AI was used to fabricate the recording. The official findings do n
 - **August 2025** Police asked the National Forensic Service to examine the recording.
 - **November 2025** The Service could not determine whether the recording was generated or altered with AI, because it had only a copy of the file and the background noise was heavy.
 - **May 2026** Police concluded that the recording was manipulated with AI, as JoongAng Ilbo first reported on May 21. They did not publish how they reached that conclusion or cite forensic support. The Public reports that police relied on the file's distribution route, the existence of several versions, and witness statements.
-- **June 2026** JTBC reported that analysts at the Supreme Prosecutors' Office found inconsistencies in the audio, including different frequency bands for the male and female voices, and concluded that a woman's voice may have been played back and re-recorded. The findings do not mention AI.
+- **June 2026** JTBC reported that analysts at the Supreme Prosecutors' Office found inconsistencies in the audio, including different frequency bands for the male and female voices, and concluded that a woman's voice concluded it may have been played back and re-recorded. The findings do not mention AI.
 - **July 2026** The Public reviewed the indictment, which describes the audio as a "manipulated voice file" and does not use the word "AI". Prosecutors cite traces of abnormal editing, statements the deceased could not have made, and an anonymous sender who refused in-person verification and demanded money.
 - **October 2026** Kim Soo-hyun's agency, Gold Medalist, said a police notice found that material used at the family's press conferences included forged KakaoTalk messages and a voice manipulated with generative AI. The agency's account is the only public version of that notice.
-- **November and December 2026** Some reports on the trial, including Weekly Kyunghyang on November 6, describe him as charged over distributing an AI-manipulated voice. Hankyung reported on December 3 that the AI allegation in the arrest warrant was left out of the indictment. We have not read the indictment.
+- **November and December 2026** Some reports on the trial, including Weekly Kyunghyang on November 6, describe him as charged over distributing an AI-manipulated voice. Hankyung reported on December 3 that his side had argued, at the October 15 bail hearing, that the indictment left out the AI allegation in the arrest warrant.
 
 Among official sources, only police, directly or through the agency's account, have said AI was used, and only about the voice recording. Police describe the KakaoTalk screenshots as edited, and no source says AI was used to alter them. Under the Network Act, defamation by false facts requires proof that the defendant knew the facts were false. How the file was made is not an element of the offence, so the court may never rule on whether AI was used.
 
@@ -208,11 +203,7 @@ He denies all the charges and seeks an acquittal. The Public reports that he fac
 
 The trial opened in November. On November 11, Kim Soo-hyun testified as a witness in a closed session that lasted about four and a half hours. The court did not let the YouTuber question the actor directly. JoyNews24 reported that the YouTuber told the court he had filed an analysis by a professor at a Korea University forensic center. According to the report, that analysis concluded that the voice was not made or altered with AI. We have not seen that analysis, and we have found no ruling on it.
 
-On December 3, the court granted bail. Weekly Kyunghyang reports that the conditions include a 50 million won deposit, a restricted residence, an electronic monitoring device and limits on going out at night. He may not contact people connected with the case or leave the country without permission. He had to pledge to attend trial and not to destroy evidence. He is also barred from referring to the case, directly or indirectly, in YouTube or social media broadcasts, interviews or posts. A hearing was held on December 7, reported as the sixth. On December 3, the day he was released, prosecutors asked the judge in his separate defamation case over another YouTuber to detain him again. On December 10 that judge declined, saying grounds for detention had not been shown and noting that he had not mentioned the complainant on air since his release.
-
-On December 3, the same day bail was granted, prosecutors asked a different Seoul Central District Court judge (Criminal Single Judge 20) to detain him in a separate defamation case. No ruling had been reported as of December 7. That case was next set for December 10. He attended the sixth hearing in this case on December 7. None of the reports mention AI.
-
-He attended the December 7 hearing, his first since release. Money Today reports that two members of Kim Sae-ron's family testified in a closed session and that their testimony was due to continue. On December 10, a judge hearing a separate case against him declined prosecutors' request to detain him, News1 reported, leaving him on bail.
+On December 3, the court granted bail. Weekly Kyunghyang reports that the conditions include a 50 million won deposit, a restricted residence, an electronic monitoring device and limits on going out at night. He may not contact people connected with the case or leave the country without permission. He had to pledge to attend trial and not to destroy evidence. He is also barred from referring to the case, directly or indirectly, in YouTube or social media broadcasts, interviews or posts. A hearing was held on December 7, reported as the sixth. On December 3, the day he was released, prosecutors asked the judge in his separate defamation case over another YouTuber to detain him again. On December 10 that judge declined, saying grounds for detention had not been shown and noting that he had not mentioned the complainant on air since his release. It was his first hearing since release. Money Today reported that morning that Kim Sae-ron's father and younger sister were due to be examined in a closed session.
 
 ## Open
 

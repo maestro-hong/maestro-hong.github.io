@@ -6,7 +6,7 @@ incident_date: 2026-12-03
 updated: 2026-12-12
 category: F
 country: United States
-status: reported
+status: litigation
 ai_claim_basis: statement
 detection_path: business
 next_check: 2027-01-09
@@ -113,7 +113,7 @@ In October 2025 DoorDash had a separate breach. BleepingComputer reported on Nov
 
 Everything about the AI claim traces to DoorDash, and we found no confirmation from anyone else. This entry shows only that a company says AI tools were used. It does not show that AI made the attack possible or changed how it was carried out.
 
-We read the page and the press coverage. We could not check the CBC report, the security FAQ, the Dasher notice, the FBI advisory Inc. mentions or BleepingComputer's 2026 coverage of this incident. Unbiased Headlines is an aggregator. We left out a spokesperson line that The Cyber Express credits to BleepingComputer, because we could not verify it.
+We read the page and the press coverage. We could not check the CBC report, the security FAQ, the Dasher notice, the FBI advisory Inc. mentions the FBI advisory. Unbiased Headlines is an aggregator. We left out a spokesperson line that The Cyber Express credits to BleepingComputer, because we could not verify it.
 
 ## The count and a claim of responsibility
 
@@ -131,9 +131,9 @@ A ransomware group calling itself The Cabal says it carried out the attack. It p
 
 **The attacker** The Cabal claims responsibility. DoorDash says it has no evidence of who was behind it.
 
-**Misuse** DoorDash says it has no evidence of harm so far. We found no report of the data being sold, leaked or used.
+**Misuse** DoorDash says it has no evidence of harm so far. Apart from the sample The Cabal posted, we found no report of the data being sold or used.
 
-**Regulators and courts** The reporting we read names no regulator action, no lawsuit and no claim of responsibility. We could not check SEC filings.
+**Regulators and courts** A proposed class action accusing DoorDash of negligence was filed in December in federal court for the Northern District of California. We have not read the complaint. We found no report of regulator action.
 
 **Notification** Whether DoorDash notified users directly. BleepingComputer's December 7 report says the notice appears to have reached partners only.
 
