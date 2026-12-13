@@ -3,13 +3,13 @@ published: true
 title: "DoorDash says attackers used AI tools to gain access to user information"
 slug: doordash-ai-tools-user-data-breach
 incident_date: 2026-12-03
-updated: 2026-12-05
+updated: 2026-12-12
 category: F
 country: United States
 status: reported
 ai_claim_basis: statement
 detection_path: business
-next_check: 2027-01-04
+next_check: 2027-01-09
 safeguard: unknown
 safeguard_outcome: unknown
 summary: "Reports from December 3 and 4, 2026 say DoorDash told users that unauthorised actors had used AI tools to gain access to information about them, mostly contact details. The company says passwords and full bank account or payment information were not accessed. It has not said how many people were affected or which AI tools were used, and we found no confirmation from anyone outside DoorDash."
@@ -52,6 +52,21 @@ sources:
     title: "DoorDash hit by new data breach in October exposing user information"
     url: "https://www.bleepingcomputer.com/news/security/doordash-hit-by-new-data-breach-in-october-exposing-user-information/"
     retrieved: 2026-12-05
+  - tier: S
+    outlet: BleepingComputer
+    title: "DoorDash discloses data breach caused by AI-powered cyberattack"
+    url: "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    retrieved: 2026-12-10
+  - tier: S
+    outlet: BleepingComputer
+    title: "DoorDash hack allegedly exposed 274 million email addresses"
+    url: "https://bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses"
+    retrieved: 2026-12-10
+  - tier: S
+    outlet: TechCrunch
+    title: "DoorDash data breach leaks over 273M users' addresses"
+    url: "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+    retrieved: 2026-12-10
 ---
 
 ## What happened
@@ -100,43 +115,25 @@ Everything about the AI claim traces to DoorDash, and we found no confirmation f
 
 We read the page and the press coverage. We could not check the CBC report, the security FAQ, the Dasher notice, the FBI advisory Inc. mentions or BleepingComputer's 2026 coverage of this incident. Unbiased Headlines is an aggregator. We left out a spokesperson line that The Cyber Express credits to BleepingComputer, because we could not verify it.
 
+## The count and a claim of responsibility
+
+On December 7, Have I Been Pwned loaded 273.9 million unique email addresses it says came from the breach. About 56% were already in its database. DoorDash has not confirmed the figure and would not tell TechCrunch how many people it notified. The count is of email addresses, not people.
+
+A ransomware group calling itself The Cabal says it carried out the attack. It posted a 6.9 million row sample on December 4 and claims to hold more than 300 million rows. Both the claim and the sample come from the group itself, and no agency has confirmed either. BleepingComputer's December 7 report says the attacker checked for vulnerabilities on October 22 and November 25 and that it is unclear when the breach happened. Its December 3 report said data was taken in that window.
+
 ## Open
 
-**The count** DoorDash has not said how many people were affected. Unbiased Headlines reports that CBC asked for the number of Canadian accounts and DoorDash said it could not provide one.
+**The count** DoorDash has not confirmed Have I Been Pwned's figure of 273.9 million email addresses or given its own.
 
 **First access** DoorDash has not said when the attackers first got in.
 
 **The weakness and the tools** The vulnerability is not described, and no AI tool or model is named.
 
-**The attacker** The page says it has no evidence of who the actors were or why they did it.
+**The attacker** The Cabal claims responsibility. DoorDash says it has no evidence of who was behind it.
 
 **Misuse** DoorDash says it has no evidence of harm so far. We found no report of the data being sold, leaked or used.
 
 **Regulators and courts** The reporting we read names no regulator action, no lawsuit and no claim of responsibility. We could not check SEC filings.
 
+**Notification** Whether DoorDash notified users directly. BleepingComputer's December 7 report says the notice appears to have reached partners only.
 
----
-
-# Review record (not part of the entry; delete before publishing)
-
-Five editors-in-chief, ten rounds. Final scores on the last draft: accuracy 9.6, depth 9.5, standards and risk 9.6, reader clarity 9.4, human voice 9.4. The last two said the one paragraph split they suggested would add about 0.1 each. That split is in this version but was not re-scored, so those two are an estimate of 9.5, not a measured score.
-
-Score history by round (accuracy / depth / standards / reader / voice):
-1: 7.0 / 8.0 / 8.5 / 7.5 / 8.5
-2: 8.5 / 8.5 / 9.0 / 8.3 / 9.0
-3: 9.3 / 9.0 / 9.2 / 8.6 / 8.5
-4: 9.4 / 9.2 / 9.2 / 8.8 / 8.0
-5: 9.2 / 9.3 / 9.4 / 9.0 / 8.3
-6: 9.4 / 9.4 / 9.0 / 8.8 / 8.6
-7: 9.2 / 9.3 / 9.2 / 8.9 / 8.7
-8: 9.4 / 9.4 / 9.4 / 9.2 / 9.0
-9: 9.5 / 9.4 / 9.6 / 9.3 / 9.3
-10: 9.6 / 9.5 / 9.6 / 9.4 / 9.4
-
-Unread or unchecked before publishing (the entry says so in "The source"):
-1. DoorDash consumer help page: read directly on December 5. Confirm the URL slug and that the wording has not changed.
-2. Source titles for Help Net Security, Inc., The Cyber Express, the Daily Wire and Unbiased Headlines were not re-checked against the live headlines. The Cyber Express title "DoorDash cyberattack" is a placeholder; replace it with the real headline.
-3. Not read: DoorDash security FAQ, DoorDash Dasher notice, CBC report, BleepingComputer 2026 article, FBI advisory (ic3.gov CSA 2026/261113), Bloomberg and WSJ coverage, any SEC filing (EDGAR refused automated access).
-4. The Dasher-only data fields are reported by outlets. The fact base does not say which, so the entry says "outlets".
-5. Coding calls for you: detection_path business (DoorDash says it discovered the activity), ai_claim_basis statement, category F.
-6. Add to the Tue/Thu/Sat rotation once published. First check 2027-01-04.

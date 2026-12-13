@@ -8,8 +8,8 @@ country: South Korea
 status: charged
 ai_claim_basis: statement
 detection_path: victim
-updated: 2026-12-05
-next_check: 2026-12-08
+updated: 2026-12-12
+next_check: 2026-01-09
 safeguard: unknown
 safeguard_outcome: unknown
 summary: "On June 23, 2026, Seoul prosecutors indicted the YouTuber who runs the channel Garosero Research Institute on charges that include defaming actor Kim Soo-hyun. He is accused of using altered KakaoTalk screenshots and a voice recording to claim falsely that the actor dated actress Kim Sae-ron when she was a minor. He denies the charges. Police concluded that the recording was manipulated with AI. The National Forensic Service could not confirm this, and reports say the indictment does not mention AI. In October, according to Kim Soo-hyun's agency, police also referred Kim Sae-ron's mother and the family's lawyer to prosecutors. His trial opened in November. On December 3, the court released him on bail after about six months in custody."
@@ -127,6 +127,26 @@ sources:
     title: "Report on the case, 2026-11-06 (headline omitted because it names the accused)"
     url: "https://weekly.khan.co.kr/article/202611061208001/"
     retrieved: 2026-12-05
+  - tier: S
+    outlet: "Weekly Kyunghyang"
+    title: "Report on the case, 2026-12-07 (headline omitted because it names the accused)"
+    url: "https://weekly.khan.co.kr/article/202612071712011/"
+    retrieved: 2026-12-08
+  - tier: S
+    outlet: "Maeil Shinmun"
+    title: "Report on the case, 2026-12-07 (headline omitted because it names the accused)"
+    url: "https://www.imaeil.com/page/view/2026120717000621921"
+    retrieved: 2026-12-08
+  - tier: S
+    outlet: Weekly Kyunghyang
+    title: "보석 석방 김세의 구치소로 유턴?‥공소청, '쯔양 사건' 구속영장 발부 요청"
+    url: "https://weekly.khan.co.kr/article/202612071712011"
+    retrieved: 2026-12-10
+  - tier: S
+    outlet: Sports Kyunghyang
+    title: "'김수현 명예훼손' 김세의, 불구속 재판 유지···법원 \"구속 사유, 충분히 소명됐다고 보기 어려워\""
+    url: "https://sports.khan.co.kr/article/202612102109003/"
+    retrieved: 2026-12-10
 ---
 
 ## The allegations
@@ -173,13 +193,15 @@ He denies all the charges and seeks an acquittal. The Public reports that he fac
 
 The trial opened in November. On November 11, Kim Soo-hyun testified as a witness in a closed session that lasted about four and a half hours. The court did not let the YouTuber question the actor directly. JoyNews24 reported that the YouTuber told the court he had filed an analysis by a professor at a Korea University forensic center. According to the report, that analysis concluded that the voice was not made or altered with AI. We have not seen that analysis, and we have found no ruling on it.
 
-On December 3, the court granted bail. Weekly Kyunghyang reports that the conditions include a 50 million won deposit, a restricted residence, an electronic monitoring device and limits on going out at night. He may not contact people connected with the case or leave the country without permission. He had to pledge to attend trial and not to destroy evidence. He is also barred from referring to the case, directly or indirectly, in YouTube or social media broadcasts, interviews or posts. He was expected to attend the hearing on December 7 without being detained.
+On December 3, the court granted bail. Weekly Kyunghyang reports that the conditions include a 50 million won deposit, a restricted residence, an electronic monitoring device and limits on going out at night. He may not contact people connected with the case or leave the country without permission. He had to pledge to attend trial and not to destroy evidence. He is also barred from referring to the case, directly or indirectly, in YouTube or social media broadcasts, interviews or posts. A hearing was held on December 7, reported as the sixth. On December 3, the day he was released, prosecutors asked the judge in his separate defamation case over another YouTuber to detain him again. On December 10 that judge declined, saying grounds for detention had not been shown and noting that he had not mentioned the complainant on air since his release.
+
+On December 3, the same day bail was granted, prosecutors asked a different Seoul Central District Court judge (Criminal Single Judge 20) to detain him in a separate defamation case. No ruling had been reported as of December 7. That case was next set for December 10. He attended the sixth hearing in this case on December 7. None of the reports mention AI.
 
 ## Open
 
 **The method** Whether AI was used remains unconfirmed by any forensic finding or court filing.
 
-**Later hearings** The next hearing we know of was reported for December 7. We have found no account of any hearing between November 11 and December 3.
+**Later hearings** The next hearing in this case was not reported. The detention request in the other case was expected to come up on December 10.
 
 **The other referrals** Prosecutors have not said whether they will charge anyone in that group.
 

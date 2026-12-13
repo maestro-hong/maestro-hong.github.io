@@ -9,7 +9,7 @@ country: United States
 status: charged
 ai_claim_basis: described
 detection_path: unknown
-next_check: 2026-12-07
+next_check: 2027-01-07
 safeguard: voice-video-check
 safeguard_outcome: bypassed
 summary: "Federal prosecutors in Manhattan unsealed an indictment on November 5, 2026 charging three men with stealing more than $129 million from companies by using AI to mimic the voices and sometimes the faces of chief executives on calls with staff. Prosecutors allege that members of the group then posed as lawyers at large international firms and directed the employees to wire money to accounts in nine countries, where it was converted to cryptocurrency. The three were arrested in Spain and the United Kingdom between June and September 2026. Extradition requests are pending."

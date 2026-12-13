@@ -3,13 +3,13 @@ published: true
 title: "Unclassified CIA and ODNI intelligence system reportedly breached; sources believe AI tool ARTEX was used"
 slug: artex-cia-odni-unclassified-system-breach
 incident_date: 2026-11-24
-updated: 2026-12-04
+updated: 2026-12-12
 category: F
 country: United States
 status: reported
 ai_claim_basis: media      # court, described, statement, media or none. See _data/claim_bases.yml
 detection_path: unknown    # provider, referral, victim, business, disclosure, outside, police or unknown. See _data/detection_paths.yml
-next_check: 2027-01-03     # no official date pending; 30 days out for an active case
+next_check: 2027-01-07     # no official date pending; 30 days out for an active case
 safeguard: unknown
 safeguard_outcome: unknown
 summary: "On November 24, 2026 the New York Times reported, citing unnamed US officials and others familiar with the matter, that the CIA and at least two other US intelligence agencies had found a breach of an unclassified system that analyses public information. Some of its sources believed ARTEX, an AI penetration-testing tool (software that probes systems for weaknesses) that the Times says was originally designed for cyber defence, was used, and said classified material was not put at risk. We found no on-the-record confirmation from any agency. No one has been publicly identified as responsible, and a reported FBI database incident is described as separate."
@@ -47,6 +47,16 @@ sources:
     title: "The Next Web report on the breach and the acting national cyber director, November 25, 2026"
     url: "https://thenextweb.com/news/cia-odni-nga-breach-artex-jay-clayton-acting-cyber-director"
     retrieved: 2026-12-04
+  - tier: S
+    outlet: The Next Web
+    title: "China-linked hackers used AI tool Artex to breach US agencies, NYT reports"
+    url: "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
+    retrieved: 2026-12-08
+  - tier: S
+    outlet: "Fox News (via Yahoo News)"
+    title: "China-linked hackers likely behind AI-driven breaches of CIA, FBI and USDA networks: report"
+    url: "https://www.yahoo.com/news/us/articles/china-linked-hackers-likely-behind-002340607.html"
+    retrieved: 2026-12-08
 ---
 
 ## The short answer
@@ -78,6 +88,12 @@ The Times cited "US officials and other people familiar with the matter." Nextgo
 
 Neither report says when the intrusion happened or was found. The Times said it was not clear what information was compromised, and Nextgov said it was unclear who carried it out or whether any information was taken. The CIA declined to comment and the NGA did not respond to the Times. Nextgov said ODNI did not return its request for comment, while the Times cited an unnamed ODNI official as saying there had been no disruptions to critical capabilities. The ODNI official's statement and Nextgov's source describing a disrupted unclassified network can both be true, but neither is on the record. We found no on-the-record statement from any of the three agencies.
 
+## Update: December 04 reporting
+
+On December 4 the New York Times reported, citing unnamed officials, that officials are now more confident China-linked hackers were behind several recent breaches of US government networks, including systems used by the CIA, the FBI and the Department of Agriculture, and that ARTEX was most likely used. We read this through Fox News and The Next Web, not the Times original. Neither names the CIA system or says it is the unclassified system covered in this entry.
+
+The Next Web says the FBI's National Crime Information Center and the Agriculture Department "look likely" to have been hit, citing some officials and experts. SpyCloud, a private firm, told the Times it concluded with high confidence that the victims included the Agriculture Department and Charter Communications. China's embassy rejected the claims. Brett Leatherman of the FBI's Cyber Branch told Nextgov/FCW that the FBI has yet to directly attribute an attack on critical infrastructure to the tool. We found no on-the-record confirmation from the CIA, ODNI or FBI.
+
 ## How solid is the reporting?
 
 The ARTEX link rests on anonymous sources and is worded as belief. The Times says some of its sources believed ARTEX was used, and Nextgov writes that it "is believed to have been used." No report cites forensic confirmation, meaning technical evidence from examining the affected systems.
@@ -106,7 +122,7 @@ The same coverage mentions five other incidents, including an FBI database incid
 
 | Incident | What the sources say |
 |---|---|
-| FBI database (National Crime Information Center) | Reported as separate. The Times says the FBI is investigating. Ynetnews, relaying CNN, says two CNN sources saw no link to this breach. According to the Times, Jay Clayton, the director of national intelligence and acting cyber director, said on ABC that the FBI "have an incident" and are dealing with it in the ordinary course. |
+| FBI database (National Crime Information Center) | Earlier reporting called it separate. On December 4 The Next Web, relaying the Times, said the FBI's database and the Agriculture Department look likely to have been hit by the same suspected China-linked actors using ARTEX. Not confirmed. The Times says the FBI is investigating. Ynetnews, relaying CNN, says two CNN sources saw no link to this breach. According to the Times, Jay Clayton, the director of national intelligence and acting cyber director, said on ABC that the FBI "have an incident" and are dealing with it in the ordinary course. |
 | US Department of Agriculture | Internal applications went offline, per the Times, which credits Nextgov. No link reported. |
 | National Security Agency (NSA) internal network | Down for days. The Times says officials said it was not a cyberattack. BleepingComputer says the NSA blamed routine maintenance. Ynetnews says Clayton said it was likely a faulty software update. No link to ARTEX reported. |
 | US Treasury's Financial Crimes Enforcement Network (FinCEN) | BleepingComputer reports that some systems were taken offline. No link reported. |
@@ -159,7 +175,7 @@ The FLASH was published 11 days before the first report. No source says when the
 
 The Times says investigators do not know who is responsible. Two of its sources told it China may be behind the breach, citing initial signs that include the use of ARTEX. That is the only attribution in the reports we reviewed, and the Times notes that Beijing routinely denies such allegations. We found no Chinese government statement on this breach.
 
-In our reading, the ARTEX sign carries little weight on its own. By the FLASH's account the tool is public, copied and mirrored, more than 1,600 control panels were exposed, and the FBI names no operator. The Times does not say what the other signs are. Nothing reported shows whether the intruder was a criminal group, a state-linked actor or someone else. We cover this case because the FBI documents criminal misuse of the tool and the reports name it, not because the actor is known.
+In our reading, the ARTEX sign carries little weight on its own. By the FLASH's account the tool is public, copied and mirrored, more than 1,600 control panels were exposed, and the FBI names no operator. The Times does not say what the other signs are. Nothing reported shows whether the intruder was a criminal group, a state-linked actor or someone else. We cover this case because the FBI documents criminal misuse of the tool and the reports name it, not because the actor is known. By December 4 the Times reported officials were more confident of a China link. This is still anonymous sourcing, and the FBI has not attributed it publicly.
 
 ## What organisations can do
 
@@ -177,7 +193,7 @@ Some of the intrusions the vendors reported reached privileged access in under t
 
 ## Reading the coverage
 
-The tool is documented by the FBI. Its link to this breach is the belief of anonymous sources, so "AI-powered attack on the CIA" is unproven. Any account that pairs the CIA and FBI as victims of one AI attack goes beyond the reporting. Because ARTEX runs on outside model providers, those providers' usage controls are one place misuse could be spotted. No source says whether any provider acted in this case.
+The tool is documented by the FBI. Its link to this breach is the belief of anonymous sources, so "AI-powered attack on the CIA" is unproven. Reports now say the CIA and FBI were among systems breached by the same suspected actors. Whether it was one incident, and whether the CIA system is the one in this entry, is unconfirmed. Because ARTEX runs on outside model providers, those providers' usage controls are one place misuse could be spotted. No source says whether any provider acted in this case.
 
 ## What we do not know yet
 
