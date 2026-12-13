@@ -3,13 +3,13 @@ published: true
 title: "Man who fooled a judge with an AI-forged bank certificate gets seven years in South Korea"
 slug: busan-ai-forged-bank-certificate
 incident_date: 2026-02-11
-updated: 2026-12-05
+updated: 2026-12-12
 category: B
 country: South Korea
 status: convicted
 ai_claim_basis: described
 detection_path: police
-next_check: 2026-12-21
+next_check: 2027-01-11
 safeguard: due-diligence
 safeguard_outcome: bypassed
 summary: "A man in his 20s in Busan avoided detention in December 2025 by giving a court a forged bank certificate. It showed about 904 million won in an account that held 23 won. Prosecutors say he made it, along with a fake medical exam certificate and fake cryptocurrency records, with the image-generation function of an AI platform. He was detained a month later after prosecutors checked the certificate with the bank. On November 12, 2026, a Busan court sentenced him to seven years in prison for fraud and forgery, one year more than prosecutors had requested."
@@ -82,6 +82,11 @@ sources:
     title: "Verdict report, Busan District Court Eastern Branch, 12 November 2026"
     url: "https://www.koreadaily.com/article/20261112024643841"
     retrieved: 2026-11-21
+  - tier: S
+    outlet: "Nate News (publisher to be confirmed)"
+    title: "AI 가짜 서류로 판사 속인 사기꾼 1심서 징역 7년"
+    url: "https://m.news.nate.com/view/20261113n00534"
+    retrieved: 2026-12-12
 ---
 
 ## What happened
@@ -122,7 +127,7 @@ Under the Criminal Act, fraud carries up to 10 years in prison and forging a pri
 
 ## The obstruction charge
 
-Coverage of the sentencing lists the charges as "fraud, forgery of private documents and others". The Korea Daily's report of November 12 names the balance certificate and a financial transaction confirmation as the private documents. It also says he forged and used a notice of non-prosecution, which is a public document. None of the coverage names obstruction, so whether he was convicted of it is still unknown.
+Coverage of the sentencing lists the charges as "fraud, forgery of private documents and others". The Korea Daily's report of November 12 names the balance certificate and a financial transaction confirmation as the private documents. It also says he forged and used a notice of non-prosecution, which is a public document. One report dated November 13 lists obstruction by deception among the charges on which he was tried before being sentenced to seven years. It does not say how the court ruled on that charge, and the other coverage we read does not name it.
 
 A 2003 Supreme Court ruling makes the charge hard to prove. It held that a suspect does not commit obstruction simply by lying or handing over false evidence. Investigators are expected to test what they are given. The offence is made out only when the evidence was fabricated so thoroughly that a careful investigation would still have reached the wrong conclusion.
 
@@ -148,6 +153,6 @@ No report names the defendant. We have not seen the indictment or the judgment.
 
 **Appeal** The seven-day window ran until about November 19, 2026. No appeal appeared in the reports we found as of November 21, 2026. We have not checked court records.
 
-**The judgment** We have not seen it. Whether the conviction covers obstruction or a separate public-document count is unknown.
+**The judgment** We have not seen it. Whether the court convicted him of obstruction or of a separate public-document count is not confirmed.
 
 **Court procedure** No report says whether the court has changed how it checks documents submitted at detention hearings.

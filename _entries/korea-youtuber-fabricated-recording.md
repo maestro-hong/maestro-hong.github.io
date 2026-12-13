@@ -9,7 +9,7 @@ status: charged
 ai_claim_basis: statement
 detection_path: victim
 updated: 2026-12-12
-next_check: 2026-01-09
+next_check: 2027-01-11
 safeguard: unknown
 safeguard_outcome: unknown
 summary: "On June 23, 2026, Seoul prosecutors indicted the YouTuber who runs the channel Garosero Research Institute on charges that include defaming actor Kim Soo-hyun. He is accused of using altered KakaoTalk screenshots and a voice recording to claim falsely that the actor dated actress Kim Sae-ron when she was a minor. He denies the charges. Police concluded that the recording was manipulated with AI. The National Forensic Service could not confirm this, and reports say the indictment does not mention AI. In October, according to Kim Soo-hyun's agency, police also referred Kim Sae-ron's mother and the family's lawyer to prosecutors. His trial opened in November. On December 3, the court released him on bail after about six months in custody."
@@ -147,6 +147,21 @@ sources:
     title: "'김수현 명예훼손' 김세의, 불구속 재판 유지···법원 \"구속 사유, 충분히 소명됐다고 보기 어려워\""
     url: "https://sports.khan.co.kr/article/202612102109003/"
     retrieved: 2026-12-10
+  - tier: S
+    outlet: Newsis
+    title: "Report on the 7 December hearing (headline omitted because it names the defendant)"
+    url: "https://nwww.newsis.com/view/NISX20261207_0003899171"
+    retrieved: 2026-12-12
+  - tier: S
+    outlet: "Money Today (via Supple)"
+    title: "Report on the 7 December witnesses (headline omitted because it names the defendant)"
+    url: "https://supple.kr/news/cmxcnkitbvrxqdgw0plv06hbk"
+    retrieved: 2026-12-12
+  - tier: S
+    outlet: News1
+    title: "Report on the 10 December ruling (headline omitted because it names the defendant)"
+    url: "https://www.news1.kr/society/court-prosecution/6383132"
+    retrieved: 2026-12-12
 ---
 
 ## The allegations
@@ -197,11 +212,13 @@ On December 3, the court granted bail. Weekly Kyunghyang reports that the condit
 
 On December 3, the same day bail was granted, prosecutors asked a different Seoul Central District Court judge (Criminal Single Judge 20) to detain him in a separate defamation case. No ruling had been reported as of December 7. That case was next set for December 10. He attended the sixth hearing in this case on December 7. None of the reports mention AI.
 
+He attended the December 7 hearing, his first since release. Money Today reports that two members of Kim Sae-ron's family testified in a closed session and that their testimony was due to continue. On December 10, a judge hearing a separate case against him declined prosecutors' request to detain him, News1 reported, leaving him on bail.
+
 ## Open
 
 **The method** Whether AI was used remains unconfirmed by any forensic finding or court filing.
 
-**Later hearings** The next hearing in this case was not reported. The detention request in the other case was expected to come up on December 10.
+**Later hearings** We have found no date for the next hearing in this case.
 
 **The other referrals** Prosecutors have not said whether they will charge anyone in that group.
 
