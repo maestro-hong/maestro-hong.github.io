@@ -1,5 +1,5 @@
 ---
-published: false
+published: true
 author: Jason Ahn
 published_on: 2026-12-18
 type: analysis
