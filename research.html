@@ -1,0 +1,23 @@
+---
+layout: default
+title: Research
+permalink: /research/
+description: Longer analyses of how criminals use AI, one subject at a time, with sources and a plain account of what is not known.
+---
+{% include i18n.html %}
+{% assign all = site.research | sort: "published_on" | reverse %}
+<div class="wrap research-head">
+  <h1 class="page__title">{{ t.research }}</h1>
+  <p class="page__sub">{{ t.research_sub }}</p>
+  {% if all.size > 0 %}
+  <p class="page__label research-count">{{ all.size }} {% if all.size == 1 %}{{ t.research_count_one }}{% else %}{{ t.research_count_many }}{% endif %}</p>
+  {% endif %}
+</div>
+
+<section class="wrap rows research-rows" id="rows">
+  {% if all.size == 0 %}
+    <p class="empty">{{ t.research_empty }}</p>
+  {% else %}
+    {% for r in all %}{% include research-row.html piece=r %}{% endfor %}
+  {% endif %}
+</section>

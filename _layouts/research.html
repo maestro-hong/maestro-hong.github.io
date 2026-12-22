@@ -1,0 +1,84 @@
+---
+layout: default
+---
+
+{% include i18n.html %}
+{% assign all = site.research | sort: "published_on" | reverse %}
+{% assign idx = -1 %}
+{% for p in all %}{% if p.url == page.url %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
+{% assign newer_i = idx | minus: 1 %}
+{% assign older_i = idx | plus: 1 %}
+{% if idx > 0 %}{% assign newer = all[newer_i] %}{% endif %}
+{% if older_i < all.size %}{% assign older = all[older_i] %}{% endif %}
+
+<article class="wrap page research">
+  <p class="page__label">
+    <a href="/research/">&larr; {{ t.back_to_research }}</a>{% if page.subject %} &nbsp;/&nbsp; {{ page.subject }}{% endif %}
+  </p>
+
+  <h1 class="page__title">{{ page.title }}</h1>
+
+  <div class="entry__meta" style="margin-top: 1.25rem">
+    <span>{{ t.by }} {{ page.author | default: site.author.name }}</span>
+    <time datetime="{{ page.published_on | date: '%Y-%m-%d' }}">{{ t.published }} {{ page.published_on | date: "%Y.%m.%d" }}</time>
+    {% if page.updated and page.updated != page.published_on %}<time datetime="{{ page.updated | date: '%Y-%m-%d' }}">{{ t.updated }} {{ page.updated | date: "%Y.%m.%d" }}</time>{% endif %}
+    <span>{{ page.read_min }} {{ t.read_time }}</span>
+  </div>
+
+  <p class="entry__lede">{{ page.summary }}</p>
+
+  {% if page.note %}
+  <div class="note column">
+    <span class="note__label">{{ page.note_label | default: t.note }}</span>
+    {{ page.note }}
+  </div>
+  {% endif %}
+
+  <nav class="toc" id="toc" aria-label="{{ t.contents }}" hidden>
+    <p class="toc__label">{{ t.contents }}</p>
+    <ol class="toc__list"></ol>
+  </nav>
+
+  <div class="prose research__body">{{ content }}</div>
+
+  <div class="prose">
+    <h2 id="sources">{{ t.sources }}</h2>
+  </div>
+  <ol class="source-list">
+    {% for s in page.sources %}
+    <li>
+      <span class="src src--{{ s.tier | downcase }}">{{ s.tier }}</span>
+      <span>
+        <a href="{{ s.url }}" rel="noopener nofollow" target="_blank">{{ s.outlet }}{% if s.title %}: {{ s.title }}{% endif %}</a>
+        {% if s.retrieved or s.read %}<br /><span class="src-retrieved">{% if s.read %}{% case s.read %}{% when "full" %}{{ t.read_full }}{% when "partial" %}{{ t.read_partial }}{% when "snippet" %}{{ t.read_snippet }}{% when "summary" %}{{ t.read_summary }}{% else %}{{ s.read }}{% endcase %}{% endif %}{% if s.read and s.retrieved %} &middot; {% endif %}{% if s.retrieved %}{{ t.retrieved }} {{ s.retrieved | date: "%Y.%m.%d" }}{% endif %}</span>{% endif %}
+      </span>
+    </li>
+    {% endfor %}
+  </ol>
+
+  <div class="prose">
+    {% if page.query %}<p class="mono">{{ t.search_used }} <code>{{ page.query }}</code></p>{% endif %}
+    <p class="mono" style="margin-top: 1.5rem">
+      {% if page.evidence_cutoff %}{{ t.evidence_as_of }} {{ page.evidence_cutoff | date: "%Y.%m.%d" }}.{% endif %}
+      {% if page.next_check %}{{ t.next_check }} {{ page.next_check | date: "%Y.%m.%d" }}.{% endif %}
+      {{ t.read_time_note }}
+      <a href="/methodology">{{ t.methodology }}</a>
+    </p>
+  </div>
+
+  {% if newer or older %}
+  <nav class="research-pn" aria-label="{{ t.research }}">
+    {% if older %}<a class="research-pn__a" href="{{ older.url }}"><span>&larr; {{ t.older }}</span>{{ older.title }}</a>{% endif %}
+    {% if newer %}<a class="research-pn__a research-pn__a--r" href="{{ newer.url }}"><span>{{ t.newer }} &rarr;</span>{{ newer.title }}</a>{% endif %}
+  </nav>
+  {% endif %}
+
+  {% assign shown = 0 %}
+  {% capture more %}{% for p in all %}{% if p.url != page.url and shown < 3 %}{% assign shown = shown | plus: 1 %}{% include research-row.html piece=p level="h3" %}{% endif %}{% endfor %}{% endcapture %}
+  {% if shown > 0 and all.size > 2 %}
+  <section class="research-more">
+    <h2 class="research-more__h">{{ t.more_research }}</h2>
+    <div class="rows">{{ more }}</div>
+  </section>
+  {% endif %}
+</article>

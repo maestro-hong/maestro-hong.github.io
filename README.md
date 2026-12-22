@@ -53,3 +53,21 @@ English pages keep their addresses. Korean pages mirror them under `/ko/`.
 - Front page and stats page text: `ko/index.html`, `ko/stats.html`
 
 **Feeds**: `/feed.xml` (English) and `/ko/feed.xml` (Korean).
+
+## Research (long analyses)
+
+The **Research** page (`/research/`) lists longer pieces, one subject each. They are separate from the entries: an entry is one case, a research piece is an analysis across cases.
+
+**Add a piece**
+
+1. Copy `_research/template.md` to `_research/<slug>.md`. The file name becomes the address (`/research/<slug>/`), not the `slug` field.
+2. Fill in the front matter. `subject` is the short label shown above the title in the list. `published_on` is the date shown to readers; use it instead of `date`, because Jekyll hides any document with a future `date`.
+3. Write the body in markdown. `##` and `###` headings build the contents list automatically (`assets/js/research.js`).
+4. Charts and drawings go in as includes on their own line between paragraphs. `_includes/research/figure.html` places a drawing with a caption. Drawings live in `assets/img/research/<slug>/`.
+5. Set `published: true` only after counsel has read the passages on named companies and the gate sheet passes. This repository is public, so an unpublished file is still readable on GitHub: do not push the piece, its `_includes/research/` files or its images until release day, and add them in the same commit that sets `published: true`.
+
+**Files**: `research.html` (the list), `_layouts/research.html` (a piece), `_includes/research-row.html` (one row), `assets/css/research-figures.css` and `assets/js/research.js` (loaded on piece pages only), research block at the end of `assets/css/style.css`.
+
+**Korean**: the nav shows "연구" on Korean pages and links to the English list for now. Research pieces have no Korean twin yet.
+
+The Research link in the menu and footer appears only once at least one piece is published, so nothing points to an empty page.

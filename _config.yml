@@ -27,6 +27,9 @@ collections:
   entries_ko:
     output: true
     permalink: /ko/entry/:name/
+  research:
+    output: true
+    permalink: /research/:name/
 
 defaults:
   - scope:
@@ -43,6 +46,11 @@ defaults:
       type: "entries"
     values:
       layout: "entry"
+  - scope:
+      path: ""
+      type: "research"
+    values:
+      layout: "research"
   - scope:
       path: ""
       type: "entries_ko"

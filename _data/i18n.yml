@@ -8,6 +8,26 @@ en:
   stats: Stats
   statutes: Statutes
   about: About
+  research: Research
+  research_sub: Longer analyses of how criminals use AI, one subject at a time. Each piece shows its sources and says what we do not know.
+  research_count_one: piece
+  research_count_many: pieces
+  research_empty: No research published yet.
+  back_to_research: Research
+  contents: Contents
+  more_research: More research
+  newer: Newer
+  older: Older
+  by: By
+  published: Published
+  read_time: min read
+  read_time_note: Reading time excludes the sources.
+  read_full: Read in full
+  read_partial: Read in part
+  read_snippet: Seen as a snippet only
+  read_summary: Seen as a summary only
+  evidence_as_of: Evidence as of
+  next_check: Next check
   search: Search
   search_placeholder: Filter entries
   menu: Menu
@@ -48,6 +68,26 @@ ko:
   stats: 통계
   statutes: 법률
   about: 소개
+  research: 연구
+  research_sub: 범죄자가 AI를 쓰는 방식을 한 주제씩 깊이 다룬 분석입니다. 각 글은 출처를 밝히고 아직 모르는 것을 적습니다.
+  research_count_one: 편
+  research_count_many: 편
+  research_empty: 아직 공개된 연구가 없습니다.
+  back_to_research: 연구
+  contents: 목차
+  more_research: 다른 연구
+  newer: 최신
+  older: 이전
+  by: 저자
+  published: 게시
+  read_time: 분 분량
+  read_time_note: 읽는 시간에는 출처가 포함되지 않습니다.
+  read_full: 전문 확인
+  read_partial: 일부 확인
+  read_snippet: 발췌문만 확인
+  read_summary: 요약만 확인
+  evidence_as_of: 근거 기준일
+  next_check: 다음 점검
   search: 검색
   search_placeholder: 사례 검색
   menu: 메뉴

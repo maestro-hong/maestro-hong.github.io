@@ -34,6 +34,7 @@
   {%- assign home_url = "/ko/" -%}
   {%- assign entries_url = "/ko/" -%}
   {%- assign stats_url = "/ko/stats/" -%}
+  {%- assign research_url = "/research/" -%}
   {%- assign feed_url = "/ko/feed.xml" -%}
   {%- assign ko_meth = site.pages | where: "url", "/ko/methodology/" | first -%}
   {%- if ko_meth -%}{%- assign meth_url = "/ko/methodology/" -%}{%- else -%}{%- assign meth_url = "/methodology" -%}{%- endif -%}
@@ -46,6 +47,7 @@
   {%- assign entries_url = "/entries/" -%}
   {%- assign meth_url = "/methodology" -%}
   {%- assign stats_url = "/stats" -%}
+  {%- assign research_url = "/research/" -%}
   {%- assign about_url = "/about" -%}
   {%- assign feed_url = "/feed.xml" -%}
   {%- assign en_url = u -%}
@@ -65,13 +67,13 @@
     {%- endif -%}
   {%- endcapture -%}
   {%- assign meta_desc = meta_desc | strip_html | strip_newlines | strip | truncate: 300 -%}
-  {%- if page.collection == 'entries' or page.collection == 'entries_ko' -%}{%- assign share_title = page.title -%}
+  {%- if page.collection == 'entries' or page.collection == 'entries_ko' or page.collection == 'research' -%}{%- assign share_title = page.title -%}
   {%- elsif page.title and page.title != 'Home' and u != '/ko/' -%}{%- assign share_title = page.title | append: ' — Unio Analytics' -%}
   {%- else -%}{%- assign share_title = site.title -%}{%- endif -%}
   <meta name="description" content="{{ meta_desc | escape }}">
   <link rel="canonical" href="{{ site.url }}{{ u }}">
   <meta property="og:site_name" content="Unio Analytics">
-  <meta property="og:type" content="{% if page.collection == 'entries' or page.collection == 'entries_ko' %}article{% else %}website{% endif %}">
+  <meta property="og:type" content="{% if page.collection == 'entries' or page.collection == 'entries_ko' or page.collection == 'research' %}article{% else %}website{% endif %}">
   <meta property="og:title" content="{{ share_title | escape }}">
   <meta property="og:description" content="{{ meta_desc | escape }}">
   <meta property="og:url" content="{{ site.url }}{{ u }}">
@@ -80,7 +82,26 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Unio Analytics: research on AI crime">
   <meta property="og:locale" content="{% if lang == 'ko' %}ko_KR{% else %}en_CA{% endif %}">
-  <meta name="twitter:card" content="summary_large_image">  <title>{% if page.title and page.title != 'Home' and u != '/ko/' %}{{ page.title }} — {% endif %}Unio Analytics</title>
+  <meta name="twitter:card" content="summary_large_image">
+  {%- if page.collection == 'research' %}
+  <meta property="article:published_time" content="{{ page.published_on | date_to_xmlschema }}">
+  <meta property="article:modified_time" content="{{ page.updated | default: page.published_on | date_to_xmlschema }}">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": {{ page.title | jsonify }},
+    "description": {{ meta_desc | jsonify }},
+    "author": { "@type": "Person", "name": {{ page.author | default: site.author.name | jsonify }} },
+    "publisher": { "@type": "Organization", "name": "Unio Analytics", "url": "{{ site.url }}" },
+    "datePublished": {{ page.published_on | date_to_xmlschema | jsonify }},
+    "dateModified": {{ page.updated | default: page.published_on | date_to_xmlschema | jsonify }},
+    "mainEntityOfPage": "{{ site.url }}{{ u }}",
+    "image": "{{ site.url }}/assets/img/og-default.png"
+  }
+  </script>
+  {%- endif %}
+  <title>{% if page.title and page.title != 'Home' and u != '/ko/' %}{{ page.title }} — {% endif %}Unio Analytics</title>
   <link rel="alternate" type="application/atom+xml" title="Unio Analytics" href="{{ feed_url }}">
   {%- if paired and site.korean_live %}
   <link rel="alternate" hreflang="en" href="{{ site.url }}{{ en_url }}">
@@ -91,6 +112,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400{% if lang == 'ko' %}&family=IBM+Plex+Sans+KR:wght@400;500&family=Noto+Serif+KR:wght@400{% endif %}&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
+  {%- if page.collection == 'research' %}
+  <link rel="stylesheet" href="/assets/css/research-figures.css">
+  {%- endif %}
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -129,6 +153,9 @@
           <li><a href="{{ meth_url }}"{% if u contains '/methodology' %} class="is-on"{% endif %}>{{ t.methodology }}</a></li>
           <li><a href="{{ stats_url }}"{% if u contains '/stats' %} class="is-on"{% endif %}>{{ t.stats }}</a></li>
           <li><a href="/statutes/"{% if u contains '/statutes' %} class="is-on"{% endif %}>{{ t.statutes }}</a></li>
+          {%- if site.research.size > 0 %}
+          <li><a href="{{ research_url }}"{% if u contains '/research' %} class="is-on"{% endif %}>{{ t.research }}</a></li>
+          {%- endif %}
           <li><a href="{{ about_url }}"{% if u contains '/about' %} class="is-on"{% endif %}>{{ t.about }}</a></li>
         </ul>
       </nav>
@@ -147,6 +174,9 @@
         <a href="{{ meth_url }}">{{ t.methodology }}</a>
         <a href="{{ stats_url }}">{{ t.stats }}</a>
         <a href="/statutes/">{{ t.statutes }}</a>
+        {%- if site.research.size > 0 %}
+        <a href="{{ research_url }}">{{ t.research }}</a>
+        {%- endif %}
         <a href="{{ about_url }}">{{ t.about }}</a>
         <a href="{{ feed_url }}">RSS</a>
       </div>
@@ -158,6 +188,9 @@
   </footer>
 
   <script src="/assets/js/register.js"></script>
+  {%- if page.collection == 'research' %}
+  <script src="/assets/js/research.js" defer></script>
+  {%- endif %}
 
 </body>
 </html>

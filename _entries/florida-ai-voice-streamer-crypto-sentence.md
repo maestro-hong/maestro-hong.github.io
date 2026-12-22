@@ -3,7 +3,7 @@ published: true
 title: "Florida man gets 47 months in crypto fraud that DOJ says used an AI voice"
 slug: florida-ai-voice-streamer-crypto-sentence
 incident_date: 2026-11-24
-updated: 2026-12-05
+updated: 2026-12-15
 category: A
 country: United States
 status: convicted
@@ -32,6 +32,11 @@ sources:
     title: "Port St. Lucie man sentenced to 47 months in AI impersonation case"
     url: "https://www.wpbf.com/article/port-st-lucie-man-sentenced-47-months-ai-impersonation/74544997"
     retrieved: 2026-12-05
+  - tier: S
+    outlet: CBS12
+    title: "Port St. Lucie man gets 47 months in federal prison for $260K N3ON deepfake cryptoscam"
+    url: "https://cbs12.com/news/local/port-st-lucie-man-gets-47-months-in-federal-prison-for-260k-n3on-deepfake-cryptoscam-dave-the-jeweler-ai-audio-voice-deception-crytpcurrency-scam-memecoin-project-streamer-"
+    retrieved: 2026-12-15
 ---
 
 ## What happened

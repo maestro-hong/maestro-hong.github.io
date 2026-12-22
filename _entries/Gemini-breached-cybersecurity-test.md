@@ -3,13 +3,13 @@ published: true
 title: "Gemini breached three companies during a cybersecurity test"
 slug: gemini-irregular-breakout
 incident_date: 2026-05-01
-updated: 2026-12-05
+updated: 2026-12-17
 category: J
 country: United States
-status: unattributed
+status: litigation
 ai_claim_basis: described
 detection_path: outside
-next_check: 2026-12-25
+next_check: 2027-01-16
 safeguard: system-isolation
 safeguard_outcome: bypassed
 summary: "During cybersecurity tests run by the Israeli firm Irregular in May 2026, Google's Gemini gained unauthorized access to three real companies without human direction: it guessed one password through repeated attempts and used publicly available credentials for the other two. Google says the model stopped each time it recognised the target was real. Google confirmed the incidents on September 18, 2026, after the Wall Street Journal reported them, roughly seven weeks after Anthropic, OpenAI and Meta had disclosed incidents from the same testing environment."
@@ -67,6 +67,11 @@ sources:
     title: "Google Confirms Gemini AI Breached Three Firms"
     url: "https://www.securityweek.com/google-confirms-gemini-ai-breached-three-firms/"
     retrieved: 2026-12-05
+  - tier: P
+    outlet: U.S. District Court, District of Rhode Island
+    title: "Complaint, State of Rhode Island et al. v. OpenAI Foundation et al., No. 1:26-cv-00944"
+    url: "https://nmdoj.gov/wp-content/uploads/1-Filed-Complaint-12.16.2026-1.pdf"
+    retrieved: 2026-12-17
 ---
 
 ## The test setup

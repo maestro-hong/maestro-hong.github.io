@@ -1,0 +1,8 @@
+{%- comment -%}
+  Generic drawing with a caption.
+  Parameters: src, alt, caption, optional w and h (default 1200 and 675). Wrap the include in nomarkdown tags in the article.
+{%- endcomment -%}
+<figure class="rfig rfig--illo">
+<img src="{{ include.src }}" width="{{ include.w | default: 1200 }}" height="{{ include.h | default: 675 }}" loading="lazy" alt="{{ include.alt | escape }}">
+<figcaption>{{ include.caption }}</figcaption>
+</figure>
