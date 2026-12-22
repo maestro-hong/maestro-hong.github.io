@@ -10,6 +10,7 @@ author: Jason Ahn
 published_on: 2026-01-01
 updated: 2026-01-01
 last_modified_at: 2026-01-01   # keep equal to updated; the sitemap uses it
+cover: /assets/img/research/<slug>/cover.svg   # 16:9 picture shown on the Research list
 read_min: 10           # words in the body divided by 220, rounded up
 evidence_cutoff: 2026-01-01
 next_check: 2026-03-01

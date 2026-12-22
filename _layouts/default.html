@@ -112,7 +112,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400{% if lang == 'ko' %}&family=IBM+Plex+Sans+KR:wght@400;500&family=Noto+Serif+KR:wght@400{% endif %}&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
-  {%- if page.collection == 'research' %}
+  {%- if page.collection == 'research' or page.url == '/research/' %}
   <link rel="stylesheet" href="/assets/css/research-figures.css">
   {%- endif %}
   <link rel="icon" href="/favicon.ico" sizes="32x32">

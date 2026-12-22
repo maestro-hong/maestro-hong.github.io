@@ -14,10 +14,10 @@ description: Longer analyses of how criminals use AI, one subject at a time, wit
   {% endif %}
 </div>
 
-<section class="wrap rows research-rows" id="rows">
+<section class="wrap research-cards" id="rows">
   {% if all.size == 0 %}
     <p class="empty">{{ t.research_empty }}</p>
   {% else %}
-    {% for r in all %}{% include research-row.html piece=r %}{% endfor %}
+    <div class="cards">{% for r in all %}{% include research-row.html piece=r %}{% endfor %}</div>
   {% endif %}
 </section>

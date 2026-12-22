@@ -1,10 +1,13 @@
 {% include i18n.html %}
 {% assign r = include.piece %}
 {% assign hl = include.level | default: "h2" %}
-<article class="row">
-  <p class="row__kicker">{{ r.subject | default: "Analysis" }}</p>
-  <a href="{{ r.url }}"><{{ hl }} class="row__title">{{ r.title }}</{{ hl }}></a>
-  <div class="row__meta">
+<article class="card">
+  <a class="card__img" href="{{ r.url }}" tabindex="-1" aria-hidden="true">
+    {% if r.cover %}<img src="{{ r.cover }}" width="1200" height="675" loading="lazy" alt="">{% else %}<span class="card__ph">{{ r.subject | default: "Analysis" }}</span>{% endif %}
+  </a>
+  <p class="card__chip">{{ r.subject | default: "Analysis" }}</p>
+  <a class="card__link" href="{{ r.url }}"><{{ hl }} class="card__title">{{ r.title }}</{{ hl }}></a>
+  <div class="card__meta">
     <span>{{ r.author | default: site.author.name }}</span>
     <time datetime="{{ r.published_on | date: '%Y-%m-%d' }}">{{ r.published_on | date: "%Y.%m.%d" }}</time>
     <span>{{ r.read_min }} {{ t.read_time }}</span>

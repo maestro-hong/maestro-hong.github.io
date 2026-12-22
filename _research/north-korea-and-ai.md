@@ -8,6 +8,7 @@ title: "North Korea and AI"
 slug: north-korea-and-ai
 updated: 2026-12-18
 last_modified_at: 2026-12-18
+cover: /assets/img/research/north-korea-and-ai/cover.png
 read_min: 29
 evidence_cutoff: 2026-12-18
 next_check: 2027-01-31
