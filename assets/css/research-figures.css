@@ -87,6 +87,7 @@ svg.tl { display: block; width: 100%; min-width: 60rem; height: auto; }
 .band ul { list-style: none; margin: 0; padding: 0; }
 .band li { font-size: 0.8125rem; line-height: 1.6; padding: 0.625rem 0; border-bottom: 1px solid var(--rule-light); }
 .band li:last-child { border-bottom: 0; }
+.band li i { display: block; font-style: normal; font-size: 0.75rem; color: var(--muted); margin-top: 0.125rem; }
 .wrong { margin-top: 1rem; padding: 0.875rem 1rem; border-left: 1px solid var(--ink); background: var(--rule-light); font-size: 0.8125rem; line-height: 1.6; }
 .wrong b { font-weight: 500; color: var(--ink); }
 

@@ -6,14 +6,14 @@ type: analysis
 subject: North Korea
 title: "North Korea and AI"
 slug: north-korea-and-ai
-updated: 2026-12-18
-last_modified_at: 2026-12-18
+updated: 2026-12-22
+last_modified_at: 2026-12-22
 cover: /assets/img/research/north-korea-and-ai/cover.png
-read_min: 29
-evidence_cutoff: 2026-12-18
+read_min: 26
+evidence_cutoff: 2026-12-22
 next_check: 2027-01-31
-summary: "North Korea has been using AI for illicit purposes such as, fake-identity IT-worker scheme, AI-assisted lures, malware and attacks on coding tools. While Unio Analytics found no report of a new capability, AI does heavy lifting of conducting repetitive tasks and sorting data in existing operations. No sources report AI operating the largest thefts (yet), though Binance's initial report, as the press relays it, mentions AI tools as the intrusion path. Another Justice Department release ties deepfake video to a North Korea's $400 million theft campaign."
-query: 'North Korea AI cyber 2026; DPRK IT workers AI deepfake; FaceStealer; UNC1069; Kimsuky local LLM; MIDNIGHT NEPTUNE SOMBERMEME; MSMT overseas labour; Binance TraderTraitor'
+summary: "North Korea uses AI in IT-worker fraud, lures and code, and in a few cases an AI tool was part of the route the attackers took. We found no report of AI running the largest thefts, and none that shows how much money AI added. Binance's incident post names an internal AI tool without explaining its role."
+query: 'North Korea AI cyber 2026; DPRK IT workers AI deepfake; FaceStealer; UNC1069; Kimsuky local LLM; MIDNIGHT NEPTUNE SOMBERMEME; MSMT overseas labour; Binance TraderTraitor; Chainalysis 2026 theft report; ARTEX; MIDNIGHT NEPTUNE; Canada NCTA; CBC fifth estate IT workers'
 sources:
   - tier: P
     outlet: US State Department, FBI and ten other governments
@@ -295,13 +295,7 @@ sources:
     outlet: Royal Canadian Mounted Police
     title: "Advisory: North Korean information technology (IT) workers (July 2025)"
     url: "https://rcmp.ca/en/news/2025/07/advisory-north-korean-information-technology-it-workers"
-    read: snippet
-    retrieved: 2026-12-18
-  - tier: S
-    outlet: HR Reporter (relaying CBC)
-    title: "Suspected North Korean spy forges Ontario architect's seal"
-    url: "https://www.hcamag.com/ca/specialization/employment-law/suspected-north-korean-spy-forges-ontario-architects-seal/541604"
-    read: snippet
+    read: partial
     retrieved: 2026-12-18
   - tier: S
     outlet: ICIJ (summarizing a CBC documentary)
@@ -417,50 +411,123 @@ sources:
     url: "https://fortune.com/2026/09/25/north-korea-bitget-387-million-crypto-attack/"
     read: snippet
     retrieved: 2026-12-18
+  - tier: P
+    outlet: Chainalysis
+    title: "2027 Crypto Crime Report: Crypto Theft Hit a Record $10B in 2026 (December 17, 2026)"
+    url: "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/"
+    read: partial
+    retrieved: 2026-12-22
+  - tier: P
+    outlet: Chainalysis
+    title: "Binance exploit: latest findings and response (October 30, 2026)"
+    url: "https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/"
+    read: snippet
+    retrieved: 2026-12-22
+  - tier: P
+    outlet: Binance
+    title: "Binance Security Incident: Initial Findings and Response Update (November 3, 2026)"
+    url: "https://www.binance.com/square/post/384314395829022"
+    read: partial
+    retrieved: 2026-12-22
+  - tier: P
+    outlet: US Department of Justice (District of Columbia)
+    title: "United States files action to recover more than $1 billion in cryptocurrency assets related to North Korean theft (November 23, 2026)"
+    url: "https://www.justice.gov/usao-dc/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-related-north"
+    read: partial
+    retrieved: 2026-12-22
+  - tier: P
+    outlet: Microsoft Threat Intelligence
+    title: "Tracking AI adoption in North Korean threat actor tradecraft (October 29, 2026)"
+    url: "https://microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/"
+    read: partial
+    retrieved: 2026-12-22
+  - tier: P
+    outlet: Canadian Centre for Cyber Security
+    title: "National Cyber Threat Assessment 2025-2026"
+    url: "https://cyber.gc.ca/en/guidance/national-cyber-threat-assessment-2025-2026"
+    read: partial
+    retrieved: 2026-12-22
+  - tier: P
+    outlet: Canadian Centre for Cyber Security
+    title: "National Cyber Threat Assessment 2027-2028 (November 2026)"
+    url: "https://www.cyber.gc.ca/en/guidance/national-cyber-threat-assessment-2027-2028"
+    read: partial
+    retrieved: 2026-12-22
+  - tier: P
+    outlet: FINTRAC
+    title: "Notice to reporting entities on North Korea (July 15, 2026)"
+    url: "https://fintrac-canafe.canada.ca/notices-avis/avs/2026-07-15-eng"
+    read: partial
+    retrieved: 2026-12-22
+  - tier: P
+    outlet: Government of Canada (Justice Laws)
+    title: "Regulations Implementing the United Nations Resolutions on the Democratic People's Republic of Korea, SOR/2006-287"
+    url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2006-287"
+    read: partial
+    retrieved: 2026-12-22
+  - tier: P
+    outlet: Government of Canada (Justice Laws)
+    title: "Special Economic Measures (Democratic People's Republic of Korea) Regulations, SOR/2011-167"
+    url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2011-167"
+    read: partial
+    retrieved: 2026-12-22
+  - tier: P
+    outlet: Global Affairs Canada
+    title: "Alert to countries, companies and other entities regarding North Korean IT workers (July 2026, French page read)"
+    url: "https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/07/alerte-a-lintention-des-pays-des-entreprises-et-dautres-entites-concernant-les-travailleurs-des-technologies-de-linformation-nord-coreens.html"
+    read: partial
+    retrieved: 2026-12-22
+  - tier: S
+    outlet: Crypto Briefing (on TRM Labs' December report)
+    title: "North Korean hackers stole a record $7.4 billion in crypto in 2026, TRM Labs says (report dated December 14, 2026)"
+    url: "https://cryptobriefing.com/north-korean-hackers-record-crypto-theft-2026/"
+    read: snippet
+    retrieved: 2026-12-22
+  - tier: S
+    outlet: Decrypt
+    title: "North Korean hackers posed as crypto firm CITA Lab to target DevOps staff: FBI (December 18, 2026)"
+    url: "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi"
+    read: snippet
+    retrieved: 2026-12-22
+  - tier: S
+    outlet: Forklog (citing Bloomberg)
+    title: "FBI uncovers North Korean hackers' fake crypto company (December 2026)"
+    url: "https://forklog.com/en/fbi-uncovers-north-korean-hackers-fake-crypto-company/"
+    read: snippet
+    retrieved: 2026-12-22
+  - tier: S
+    outlet: Bloomberg Government
+    title: "US details $2.7 billion freeze after North Korea's Binance hack (November 12, 2026)"
+    url: "https://news.bgov.com/white-collar-and-criminal-law/us-details-2-7-billion-freeze-after-north-koreas-binance-hack"
+    read: snippet
+    retrieved: 2026-12-22
 ---
 
 ## The reality
 
-North Korea uses AI, and now that is not a surprise. Major tech firms, such as Microsoft, Google, CrowdStrike, Check Point and the South Korean firm Genians describe North Korean groups using AI to write phishing lures, build fake personas, draft code and research targets. On July 31, a total of 11 governments (Canada among them), warned the public that North Korean IT workers now use AI to hide their identity. Based on the Unio Analytics research, most of what the reports document on how North Korea manipulates AI is by implementing to the existing work that AI helps along, where we found no report of a new capability.
+AI helps North Korean operators look more convincing and work faster. Chainalysis counts nearly $8 billion stolen by suspected North Korean actors in 2026, and how much of that AI added is the open question. It has not replaced the people who run the operations, and nothing public shows how much extra money it brought in. The sources point to a different risk than better malware: the person on a call, the recruiter or the coding assignment may be fake, and attackers can turn a company's own AI tools against it. Canadian readers can go straight to "What the Canadian record says".
 
-The major driving force of North Korea using AI for crime is to generate more financial gains. Sanctions leave Pyongyang short of money, and two large sources of income are (1) remote IT work at foreign countries under false identities and (2) cryptocurrency theft. With the development of AI, it lowers the barrier to commit the crime. It essentially removes the 'presentation bottleneck'. In hiring fraud, it means using a methods to fabricate their identity, speak fluent English and demonstrate passable technical skills; in the social engineering method in crypto scam it means the ability to use sophisticated deepfake to fabricate their identity.
+Tech and security firms such as Microsoft, Google, CrowdStrike and Check Point, and the South Korean firm Genians, describe North Korean groups using AI to write phishing lures (fake messages meant to get a click), build fake personas and draft code. On July 31, eleven governments, Canada among them, warned the public that North Korean IT workers use AI to hide their identity. The reports we read describe old work that AI speeds up. The one new element is that in a few intrusions an AI tool was part of the route the attackers took.
 
-<aside class="pull"><p>That is a mechanism, not a measurement.</p></aside>
+Governments and security firms say North Korea uses AI largely for money. Sanctions leave North Korea's government short of cash, and two large sources of income are remote IT work for foreign companies under false identities and cryptocurrency theft. Investigators used to spot these schemes by clumsy language. AI now fixes some of that, though the July 2026 alert still lists unnatural language as one sign among several. The Justice Department says North Korean hackers used what it calls "artificial deepfakes" of well-known people, though it does not say how much they mattered.
 
-The North Korea's use of AI appears at the edges of the largest thefts and not at the centre. Binance's initial report states the attackers used an internal AI tool to take over two systems. The FBI attributes the theft of more than $6 billion in virtual assets from Binance to North Korea (TraderTraitor is its name for the responsible group), and the Justice Department says more than $2.7 billion in Binance-linked assets has since been frozen. Nothing else Unio Analytics read shows AI planning or running Bybit, Drift, KelpDAO, Bitget or Binance. The Justice Department separately ties deepfake video to FaceStealer, a North Korea state-sponsored campaign that stole more than $400 million over 18 months, without saying how much the deepfakes contributed.
+Binance's November 3 incident post says one compromised engineer's machine and an internal AI tool served as a stepping stone to take over two other systems. It gives no sign that AI did any of the attackers' work, and we read no AI role in any other large theft.
 
 {::nomarkdown}
 {% include research/nk-thefts.html %}
 {:/nomarkdown}
 
-Through the end of 2027, Unio Analytics believe two things possible: another victim besides Binance will disclose an intrusion conducted with AI coding tool or its configuration, and that a government or vendor will say an agentic tool (software that carries out multi-step tasks on its own) ran a North Korean intrusion from end to end. A North Korean frontier-scale model (one matching the most advanced Western systems) and external help from the allies with computing hardware are unlikely to be shown publicly.
-
-The table below is sorted based on how information are sourced. "Stated" means the information has been retrieved from government document, "seen" that an AI company saw it in its own logs or marks, "assessed" that a security company inferred it from its own data, and "reported by the victim" that the company affected self-reported.
-
-| Level | What it covers |
+| Judgment | Confidence |
 |---|---|
-| Stated in a government document | IT workers use AI to hide their identities (July 31 alert). Facilitators help buy AI services (FBI, 2025). Networks use AI tools (Treasury, October 28). Deepfake video in a campaign tied to $400 million in theft (Justice Department, November 12). The Binance theft is attributed to North Korea (FBI, October 31). |
-| Seen by an AI provider, in its logs or its own marks | Operatives used Claude to build identities and do the work (Anthropic). SynthID watermarks on recruiter-profile images (Google). |
-| Assessed by a security company | AI in lures, code and personas (Microsoft, CrowdStrike, Google). AI-made decoys, an AI-assisted backdoor (a hidden way back into a system) and coding-agent traces (Genians, Check Point). Mandiant (Google's incident-response unit) reported a fake-Zoom case in February but could not verify the AI use. |
-| Reported by the victim, initial | Binance: AI tools in the intrusion path. Drift: a six-month in-person operation, with no mention of AI. |
-| Projection or opinion | Autonomous attacks, military AI progress, Russian or Chinese technology help. |
-| Not shown in anything we read | AI generating or running the Bybit, Drift, KelpDAO, Bitget or Binance thefts (crypto platforms hacked in 2025 and 2026). A North Korean frontier-scale model. A foreign supply of AI chips. |
-
-## Pyongyang & the UN
-
-The UN panel that investigated North Korean sanctions violations ended on April 30, 2024, after Russia vetoed its renewal. Eleven countries, Canada among them, set up the Multilateral Sanctions Monitoring Team in October 2024 to fill the gap. Since then, most enforcement has come from national action, such as American indictments, sanctions designations (placing people or companies on a sanctions list) and alerts like the one on July 31, 2026. Fewer investigators are now looking, so a report that finds nothing tells us less than it used to. When this piece says no transfer has been documented, that means none that we know of, not that none has happened.
-
-The money comes from two engines in North Korea. The first is labour. The MSMT's report of September 16, 2026 estimates 35,600 to 101,280 North Korean workers in at least 17 countries, earning the state $450 million to $800 million in 2025, mostly in China (20,000 to 70,000) and Russia (15,000 to 30,000). The figures cover all overseas labour, of which IT work is one part, and the state takes 80 to 90 percent of wages.
-
-{::nomarkdown}
-{% include research/nk-workers.html %}
-{:/nomarkdown}
-
-The second engine is theft. Chainalysis, a firm that traces crypto transaction flows, put North Korean theft in 2025 at about $2 billion, anchored by the roughly $1.5 billion Bybit loss in February 2026. For the first half of 2026, TRM Labs attributes about $643 million of hack losses, of which 66 percent of the total is linked to North Korea (the figure excludes IT-worker income). Then came Bitget in September and Binance hack on October 2026; the gross figures in 2026 runs well ahead of 2025.
-
-Diplomacy offers little relief. Seoul is moving off denuclearization-first: Unification Minister Chung Dong-young said on July 23, 2026 that the government has shifted to a peace-first policy, according to the Korea Times. Researcher at South Korea's defence-institute think-tank calls the change largely rhetorical, NPR reports. A Korea Times analysis says Washington wants another US president and Kim Jong Un, but that North Korea has offered no direct response and rejects talks premised on denuclearization. Meanwhile, the Ninth Party Congress in February adopted a 2026-2030 plan that North Korea's UN mission says stresses information technology and AI, and Radio Free Asia reports that its defence part lists AI-equipped unmanned attack weapons. Xi Jinping's June visit to Pyongyang and Kim Jong Un's December trip to China suggest China is moving closer. Unio Analytics assume North Korea still needs the money, so we expect the state to keep looking for cheaper ways to run these schemes. China and Russia are accused of evading sanctions, so joint international pressure looks weak. In our view, the actions that can still make a difference are the countries can take themselves: going after the people who run the schemes and the networks that turn stolen crypto into cash.
+| North Korean groups use AI in hiring fraud, lures and code, and have for some time. | High |
+| AI mostly speeds up and polishes existing operations, and Microsoft says people still direct the activity it tracks. | Moderate |
+| In some intrusions, a victim's AI tools or coding assistants were part of the route the attackers took. Among the published cases we read, three fit, and that small number is why we say Moderate. | Moderate |
+| No public source shows how much AI added to the size of the largest thefts. | High |
+| We found no public evidence that China or Russia supplies AI computing help to North Korean cyber units. The evidence is thin either way. | Low |
 
 ## How North Korea uses AI
+
+We sort the uses by what AI does for the attacker: help with hiring and disguise, help with lures and code, and in a few cases a place on the attackers' route inside the victim's own AI tools. A further question is whether AI acts as an autonomous operator. We found emerging use of agentic tools, which carry out steps with little human input, and no established case of full autonomy.
 
 {::nomarkdown}
 {% include research/nk-timeline.html %}
@@ -468,97 +535,97 @@ Diplomacy offers little relief. Seoul is moving off denuclearization-first: Unif
 
 ### Getting hired
 
-The July 31 alert, issued by Canada and ten other nations states that workers use increasingly sophisticated methods, including the integration of AI to obscure their identities. The government warns the public for any red flags, such as looking at any detail that appears manipulated or artificially generated, and states workers may use translation tools or large language models (chatbot-style AI) to produce convincing profiles. Several secondary write-ups describe the alert as warning about real-time deepfakes. Speaking at a July 2026 conference, an FBI cyber official said the bureau is seeing AI use "across that entire spectrum" of the scheme, according to Yahoo Finance.
+The July 31 alert, issued by eleven governments including Canada, states that workers use increasingly sophisticated methods, including AI, to obscure their identities. It says workers may use translation tools or large language models (chatbot-style AI) to produce convincing profiles, and it mentions video that looks manipulated or artificially generated. Several secondary write-ups say the alert warns about real-time deepfakes, but the text we read does not use that phrase. Speaking at a July 2026 conference, an FBI cyber official said the bureau is seeing AI use "across that entire spectrum" of the scheme, according to Yahoo Finance.
 
 {::nomarkdown}
 {% include research/nk-hiring.html %}
 {:/nomarkdown}
 
-Anthropic reported in August 2025 that North Korean operatives used its Claude model to create false identities, pass technical assessments and continue to use the AI assistant once hired. Microsoft's March report says the group it tracks as Jasper Sleet uses AI across the whole sequence of getting hired and staying hired. CyberScoop's summary report adds two details. One is a face-swap application used to insert workers' faces into stolen identity documents. The other is the same AI-generated photo re-used across several personas, which shows how AI also leaves tracks. CrowdStrike, which tracks a similar IT-worker scheme as Famous Chollima, said in its 2026 threat report press release that the activity more than doubled in 2025 and that the operators used AI-generated personas to scale.
+Anthropic reported in August 2025 that North Korean operatives used its Claude model to create false identities, pass technical assessments and continue to use the AI assistant once hired. Microsoft's March report, which we read as a snippet, says the group it tracks as Jasper Sleet uses AI to get hired, stay hired and misuse access at scale. A hired worker has the same logins as any employee, and the sources describe this as an insider-access concern as well as hiring fraud. CyberScoop's summary report adds two details. One is a face-swap application used to insert workers' faces into stolen identity documents. The other is the same AI-generated photo re-used across several personas, which gives investigators a clue. CrowdStrike, which tracks a similar IT-worker scheme as Famous Chollima, said in its 2026 threat report press release that Famous Chollima activity grew sharply in 2025 and that operators used AI-generated personas to scale up.
 
-Treasury's October 28 release adds a Russian dimension. It sanctioned ten individuals and one North Korean state controlled company in Russia, whose six Russia-based IT workers generated more than $750,000, and says the networks use emerging technologies including AI tools.
+Treasury's October 28 release names Russia. It sanctioned ten individuals and one entity it describes as controlled by the DPRK, North Korea's official name, and located in Russia. It says that entity's six Russia-based IT workers generated more than $750,000 since 2025, and that the networks use emerging technologies including AI tools.
 
-When the FBI describes how the scheme is changing, the changes have little to do with technological development. In its October public service announcement, the bureau says facilitators are taking on more of the work, jobs are being subcontracted to freelancers in South Asia and West Africa, and laptop farms (homes where company laptops sit online so workers abroad can login) are increasing but smaller, so that a number of single raid is less. AI is not mentioned anywhere in that announcement. The July alert and the FBI official's remarks do mention AI, but only in the steps that help a worker get hired under a false identity: writing convincing profiles, translating, and producing video that hides who is on the call. The changes the FBI describes in response to enforcement have nothing to do with AI. They are about making the operation harder to shut down, by using more middlemen, more freelancers and more small laptop farms. In other words, AI helps the workers get jobs, and the scheme survives enforcement by being harder to pin down, not by being smarter. North Korea's IT workers and their helpers have dodged crackdowns by changing how they are organized, not by using more AI.
-
-<aside class="pull"><p>North Korea's IT workers and their helpers have dodged crackdowns by changing how they are organized, not by using more AI.</p></aside>
+In its October public service announcement, the FBI says facilitators, the helpers who handle laptops and accounts, are taking on more of the work, jobs are being subcontracted to freelancers in South Asia and West Africa, and laptop farms (homes where company laptops sit online so workers abroad can log in) are growing in number but getting smaller, so that no single raid takes down much. The announcement does not mention AI. The July alert and the FBI official's remarks do, but only for the steps that help a worker get hired under a false identity: writing convincing profiles, translating, and producing video that hides who is on the call. So AI helps workers get hired. To avoid raids, they spread out, and the FBI does not say they use more AI to do that.
 
 ### Getting someone to click
 
-Phishing and recruitment lures are the second heavy use. Microsoft's October 29, 2026 report ranks eight North Korean groups based on how much AI is used during their work and rates overall adoption as high. The report claims one of the groups, Onyx Sleet, produced more than 100 tailored PDF lures in August and September, dozens created minutes apart with AI.
+Phishing and recruitment lures are the second heavy use. Microsoft's October 29, 2026 report places eight North Korean groups in four stages of AI adoption and rates overall adoption as high. Jade Sleet, Coral Sleet and Jasper Sleet are in the top stage, which Microsoft calls "operationalized", and no group is in the lowest stage, which it calls "emerging". The report says one of the groups, Onyx Sleet, produced more than 100 tailored PDF lures in August and September, and Microsoft says file metadata (details stored inside a file) shows dozens created within minutes of each other and rates it highly likely that an AI platform produced them.
 
-Genians reported on August 10, 2026 that decoy documents used by Kimsuky, a long-running North Korean espionage group, appear in 2026 to be AI-generated. Its evidence was found in the files: a Python document library named in the metadata, near-identical times of day on decoys created two weeks apart, and template-like layouts. It also found traces of local language-model tools such as Ollama, GPT4All and Msty, which run on the attacker's own machine and leave no vendor logs. Genians found no sign of independent model training and calls several of its attribution clues inconclusive on their own. A September 7, 2026 follow-up reported the name of an AI coding agent in the metadata of some decoy PDFs. Unio Analytics treat both reports as a careful vendor's inference, real information short of proof.
+Genians reported on August 10, 2026 that decoy documents used by Kimsuky, a long-running North Korean espionage group, appear in 2026 to be AI-generated. Its evidence was found in the files: a Python document library named in the metadata, near-identical times of day on decoys created two weeks apart, and template-like layouts. It also found traces of local language-model tools such as Ollama, GPT4All and Msty, which run on the attacker's own machine and leave no vendor logs. Genians found no sign of independent model training and calls several of its attribution clues inconclusive on their own. A September 7, 2026 follow-up reported the name of an AI coding agent in the metadata of some decoy PDFs, and notes that leftover template placeholders in those files could also be a human mistake. We read both as a careful vendor's inference. That is evidence, but it falls short of proof.
 
-Check Point reported in January 2026 on a PowerShell backdoor it attributes to Konni, a long-running North Korean actor, and says the code strongly indicates AI-assisted development.
+Check Point reported in January 2026 on a PowerShell backdoor (a hidden way back into a system) it attributes to Konni, a North Korean actor, and calls the backdoor AI-generated, though the page we read does not show how it reached that judgment.
 
-Google's November 2026 report provides one of the firmer signs of AI in the lure pipeline. The cluster it calls 'MIDNIGHT NEPTUNE', which Google lists among activity it links to the DPRK (North Korea's official name) and describes as "suspected," used fraudulent recruiter profiles with imagery carrying SynthID watermarks, the invisible marks Google embeds in content made with its generative tools. Google also judged some staging scripts likely written by a language model.
+Google's November 2026 report gives one of the firmer signs of AI in lures. It lists a cluster it calls 'MIDNIGHT NEPTUNE' among activity it links to the DPRK and describes it as "suspected." The cluster used fraudulent recruiter profiles with imagery carrying SynthID watermarks, the invisible marks Google embeds in content made with its generative tools. Google also judged that some of the attackers' setup scripts were likely written by a language model.
 
-The theft side uses the same method. The Justice Department's November 12, 2026 release describes a campaign it calls FaceStealer, where the group conducts crime with surreptitiously recorded videos and "artificial deepfakes". North Korean hackers "use super intelligence (SI) to develop deepfake videos" of well-known people. The release does not define the term, names no defendant and does not state how much of the $400 million stolen over the last 18 months the deepfakes accounted for. Mandiant reported in February 2026 on a fake Zoom meeting where the victim reported seeing what appeared to be a deepfake of another chief executive. Yet, Mandiant could not verify the use of AI in that instance, and says it suspects with high confidence that the actor, UNC1069, is linked to North Korea.
+Deepfakes also appear in thefts. The Justice Department's November 12, 2026 release describes a campaign it calls FaceStealer and says North Korean hackers used secretly recorded video and what it calls "artificial deepfakes" of well-known people. In the part we read, the release names no defendant and does not state how much of the $400 million stolen over the last 18 months the deepfakes accounted for. Mandiant (Google's incident-response unit) reported in February 2026 on a fake Zoom meeting where the victim reported seeing what appeared to be a deepfake of another chief executive. Mandiant could not confirm AI was used. It suspects with high confidence that the actor, UNC1069, has ties to North Korea.
 
 ### Writing and shipping code
 
-Microsoft's October 2026 report states Coral Sleet has trojanized private GitHub repositories (tampered with them so they carry malware) since April 2026 with likelihood of using AI. Google reported in May 2026 that it observed APT45, which Mandiant tracks as a North Korea-linked group, sending thousands of repetitive prompts to analyze software vulnerabilities and validate proof-of-concept exploits, a volume it described as impractical to manage without assistance of AI. Google provided no confidence level, did not state where it made the observation and described no action against the group.
+Microsoft's October 2026 report states Coral Sleet has trojanized private GitHub repositories (tampered with them so they carry malware) since April 2026, and rates it highly likely that an AI-enabled development platform was used. Google reported in May 2026 that it observed APT45, which Mandiant tracks as a North Korea-linked group, sending thousands of repetitive prompts to analyze software vulnerabilities and validate proof-of-concept exploits (test attack code), a volume it described as impractical to manage without AI help. Google provided no confidence level, did not state where it made the observation and described no action against the group.
 
-Microsoft claims Onyx Sleet and Pearl Sleet have used the agentic tool ARTEX, an open-source tool that automates attack steps since late October 2026. The FBI's November 13, 2026 alert on ARTEX names no state or group behind it, so Microsoft's observation says little about who built the capability: North Korean groups picked up a tool anyone can download. Microsoft's October 2026 report calls the North Korean operations human-directed and not fully autonomous.
+Microsoft says Onyx Sleet and Pearl Sleet have used ARTEX, an open-source agentic tool that carries out attack steps with little human input, since late October 2026. The FBI's November 13, 2026 alert on ARTEX attributes the tool to no state and says an individual developer released it on GitHub in July 2026 and that it spread through forks (copies of the code) and archived copies after the repository was removed in October, so Microsoft's observation says little about who built the capability: a tool anyone can download, which Microsoft says North Korean groups used. Microsoft's October 2026 report calls the North Korean operations human-directed and not fully autonomous.
 
 ### Going after the AI tools
 
-When the victim's AI tools get caught up in the attack.
+In these cases an AI tool, or code an AI assistant suggested, was part of the route the attackers took. In Binance's account the tool's role is unclear. Among the published cases we read, three fit.
 
 {::nomarkdown}
 {% include research/nk-package.html %}
 {:/nomarkdown}
 
-ReversingLabs described a campaign named PromptMink and attributed to Famous Chollima. It publishes layered npm packages (reusable code libraries that developers install automatically), with clean first-layer packages importing second-layer ones that carry the malicious code, a design ReversingLabs says is aimed at fooling automated coding assistants more than human developers. On February 28, 2026, a commit co-authored by an AI model added a first-layer package to an open-source autonomous trading-agent project, which pulled the malware.
+As The Hacker News relays it from a snippet we read, ReversingLabs described a campaign named PromptMink and attributed to Famous Chollima. It publishes layered npm packages (reusable code libraries that developers install automatically), with clean first-layer packages importing second-layer ones that carry the malicious code, a design ReversingLabs says is aimed at fooling automated coding assistants more than human developers. On February 28, 2026, a code change co-authored by an AI model added a first-layer package to an open-source autonomous trading-agent project, which pulled the malware.
 
-Google's MIDNIGHT NEPTUNE case works differently. In the intrusions Google describes, the actor got in through fraudulent recruiter profiles and ClickFix lures (fake error prompts that trick users into running malicious commands) on fake meeting platforms, aimed at cryptocurrency firms in North America and Europe, then pivoted into internal code repositories. In those repositories it edited a settings file used by Claude Code so that starting the tool downloaded a backdoor called SOMBERMEME, and it generated GitHub access tokens named after Microsoft Copilot to blend in. Google describes no flaw in Claude Code; the actor had already reached the repositories. The settings file worked as code: starting the tool ran whatever the attacker had put there.
+Google describes a different path in the MIDNIGHT NEPTUNE case. In the intrusions Google describes, the actor got in through fraudulent recruiter profiles and ClickFix lures (fake error prompts that trick users into running malicious commands) on fake meeting platforms, aimed at cryptocurrency firms in North America and Europe, then pivoted into internal code repositories. In those repositories it edited a settings file used by Claude Code so that starting the tool downloaded a backdoor called SOMBERMEME, and it generated GitHub login tokens named after Microsoft Copilot to blend in. Google describes no flaw in Claude Code; the actor had already reached the repositories. On Google's account, starting the tool then ran the altered file.
 
-Binance's account is the largest of the three, and the weakest on the AI link. Its initial incident report, as SecurityWeek and The Record relay it, describes a campaign over several months. In June 2026, an engineer on the wallet team downloaded a tampered installer while searching for a popular AI coding tool, and security caught it. In September a second engineer, courted through fake interviews with a company that does not exist, downloaded a "coding assignment" that hid a malicious repository, and Binance says its endpoint protection (security software on employees' computers) missed the malware. On October 29, 2026 the attackers reached the wallet-signing tools, the systems that approve transactions.
+Binance's account is the largest of the three, and the weakest on the AI link. Binance's November 3 incident post, as SecurityWeek and The Record relay it, describes a campaign over several months. In June 2026, an engineer on the wallet team downloaded a tampered installer while searching for a popular AI coding tool, and security caught it. In September a second engineer, courted through fake interviews with a company the report describes as fictitious, downloaded a "coding assignment" that hid a malicious repository, and Binance says its endpoint protection (security software on employees' computers) missed the malware. On October 29, 2026 (October 30 on Binance's UTC+8 clock) the attackers reached the wallet-signing tools, the systems that approve transactions.
 
-The AI comes between those two. On October 20, 2026, per the report, the attackers used the infected machine and an internal AI tool to take over two other systems. The report does not explain how the tool was used, and Unio Analytics cannot confirm whether it was an enabler, a target or an incidental host. Binance states it is engaging independent security firms to review the incident. North Korea rejected the attribution, SecurityWeek reports.
+Binance first mentions the AI tool between those two events. By October 20, 2026, per the report, one infected machine and an internal AI tool served as a stepping stone to take over two other systems. The report does not say what role the tool played. The same post says Binance rebuilt the affected AI tool and tightened access controls. Binance puts the amount at about $6.34 billion. Chainalysis says $6.4 billion, and the FBI says more than $6 billion. Binance also says it is inviting independent security experts to review the incident and verify its findings. North Korea rejected the attribution, SecurityWeek reports.
 
 {::nomarkdown}
 {% include research/nk-binance.html %}
 {:/nomarkdown}
 
-## What the record can and cannot see
+Press reports of an FBI notice describe a similar fake-recruiter lure with malware-carrying coding tests. Forklog, citing Bloomberg, reports that an approach to a Binance engineer weeks before the theft used the name CITA Lab. We did not read the notice, and as relayed it describes no AI role.
 
-Every AI claim in this report comes from organizations who could see part of the entire picture. Microsoft, Google, Anthropic and OpenAI see activity that crosses their own platforms. OpenAI's case study of Korean-language operators says it could not independently attribute them to North Korea, and it blocks access from North Korea, so any North Korean use would have to arrive by other routes. According to CyberScoop's account of the report, OpenAI described the actors it banned in October 2025 as fitting AI into existing workflows rather than building new ones around it. Models hosted in China, or run locally as Genians found through Kimsuky produce logs that are not visible to Western vendors.
+None of the published accounts describes a flaw in an AI model itself.
+
+## Does AI explain the size of the thefts?
+
+The thefts grew while AI use spread, and it is tempting to say AI caused the growth. No source we read shows that. In our reading, size also depends on how much money is within reach, such as how much sits in one hot wallet (an internet-connected crypto wallet). No source we read ranks the causes. In 2025, Chainalysis counted about $2.02 billion stolen by North Korea-linked hackers, most of it the roughly $1.5 billion taken from Bybit.
+
+In its December 17 report, Chainalysis, a firm that traces crypto flows, counts nearly $8 billion stolen by suspected North Korean actors in 41 attacks so far in 2026, about 86 percent of hack losses by value, against 15 percent in 2021. TRM, in a report dated December 14 that Crypto Briefing relays, counts about $7.4 billion through December 7. The two firms differ by about $0.6 billion. TRM counts through December 7 and puts North Korea's share at 83 percent, against Chainalysis's 86 percent. We could not tell whether counting dates or attribution methods explain the gap.
+
+Chainalysis says AI has lowered the barriers to finding vulnerabilities, building exploits and scaling attacks, can help attackers launder funds faster, and may be contributing to a higher baseline of attacks. It bases this on code-related exploits that rose around releases of large open-weight models (ones anyone can download and run), and it frames the link as a correlation. Its account of the Binance theft, which we read only as a snippet, describes a fake job offer that delivered malware. In the part we read, it does not say AI caused or enabled any North Korean theft, and its one worked AI example, the $116 million Coldcard hack, is not attributed to North Korea. The sources we read describe AI tools as widely available to attackers. We cannot say how much it adds to the totals.
+
+Three limits apply to anyone trying to measure AI's share. First, a victim's investigation reconstructs what happened inside the victim's own systems. AI used on the attacker's side, such as writing a fake recruiter's messages, may leave no trace in that report, so a victim's report may leave out AI that the attackers did use. Second, the reverse also holds: finding AI in an intrusion does not show the theft would have failed without it. Third, a stolen total counts what left the victim's wallets. It does not count what North Korea ended up keeping: Chainalysis says laundering can take months, and the Justice Department says freezes and seizures have since removed part of it.
+
+## Sanctions monitoring and the overseas labour program
+
+The UN panel that investigated North Korean sanctions violations ended on April 30, 2024, after Russia vetoed its renewal. Eleven countries, Canada among them, set up the Multilateral Sanctions Monitoring Team (MSMT) in October 2024 to fill the gap. Since then, most enforcement has come from national action, such as American indictments, sanctions designations (placing people or companies on a sanctions list) and alerts like the one on July 31, 2026. Fewer investigators are now looking, so a report that finds nothing tells us less than it used to. When this piece says no transfer has been documented, it means none that we know of.
+
+The MSMT's report of September 16, 2026, which we read only in part, estimates 35,600 to 101,280 North Korean workers in at least 17 countries, earning the state $450 million to $800 million in 2025, mostly in China and Russia. These are its estimates, not our counts. They cover the whole overseas labour program, and the MSMT says a majority of that revenue came from IT workers, but the part we read gives no separate headcount for them. The MSMT reports that the state confiscates 80 to 90 percent of wages, sometimes more than a worker earns, and tightly controls where workers go and whom they contact. The MSMT describes state-imposed forced labour. The headcount covers the whole program and is not a count of operators.
 
 {::nomarkdown}
-{% include research/nk-fog.html %}
+{% include research/nk-workers.html %}
 {:/nomarkdown}
-
-The published cases are probably only part of the real picture. Where an actor leaves no traces, we see nothing at all. Vendors sell detection products, so readers should weigh their findings accordingly. Agreement among the FBI, Microsoft and CrowdStrike is weaker confirmation than it looks, because their cases may overlap. Most lure findings are read from file metadata, writing style or leftover prompts, and those clues can point toward AI and still be wrong.
-
-## What North Korea builds
-
-North Korea has worked on AI for years, and its steady development is visible to the world. Kim Il Sung University turned its information science faculty into an AI faculty in July 2025, according to News1 as carried by AFPBB. In late 2026 state television showed a domestic chatbot, which Radio Free Asia reports tells users to ask only science and technology questions and bans political ones. Minjung Kim of South Korea's Institute for National Security Strategy called it more a propaganda tool than evidence of capability.
-
-The North Korean press reveals such AI development. South Korea's Institute for National Security Strategy reviewed Rodong Sinmun, the ruling party's newspaper, and found limited coverage of foreign AI until 2023, repeated citation of foreign leaders on the subject from 2024, and from December 2024 a link between AI and military innovation, nationalization and state-led models. Its brief says authorities now portray AI as a strategic asset the state must take responsibility for.
-
-State media made a military claim too. Reuters reported that North Korea had tested tactical cruise missiles on May 26, 2026 and that their hit accuracy was AI-guided. TrendAI's first-half 2026 report calls AI-guided missile tests in May confirmed. Unio Analytics could not find any independent description of what the AI was responsible.
-
-On hardware, the public evidence is modest. Minjung Kim's June 2026 analysis of North Korean research papers found chips released between 2016 and 2018, several of them consumer or mobile parts. How the chips got into North Korea is not confirmed, and she infers transshipment, meaning rerouting through third countries. RFA's December 2026 report adds that unreliable power limits how continuously North Korea can run LLMs, and quotes that open-weight models, which anyone can download and run privately, can be tuned on a few older chips and could sidestep export controls.
-
-The domestic AI program and the North Korea's hacking programs show no connection in anything Unio Analytics found: the hackers use foreign tools, and the domestic program is limited by power, chips and isolation.
 
 ## Who North Korea relies on
 
 ### Facilitators and host states
 
-The facilitator layer in the IT-worker scheme is the best-documented dependency. The FBI's July 2025 notice says facilitators help receive company laptops, set up remote access, re-ship laptops overseas, open financial accounts, attend interviews on workers' behalf and help buy and fund web services. The July 31 alert says workers live in North Korea, China, Russia, and Southeast Asian and African countries. Radio Free Asia, citing an independent researcher's analysis of more than two million messages in a North Korean IT-worker chat, reports signs that laptops were being routed to Pakistan, though the researcher could not confirm the cause.
+Facilitators are the best-documented support for the IT-worker scheme. The FBI's July 2025 notice says facilitators help receive company laptops, set up remote access, re-ship laptops overseas, open financial accounts, attend interviews on workers' behalf and help buy and fund web services. The July 31 alert says workers live in North Korea, China, Russia, and Southeast Asian and African countries. Radio Free Asia, citing an independent researcher's analysis of more than two million messages in a North Korean IT-worker chat, reports signs that laptops were being routed to Pakistan, though the researcher could not confirm the cause.
 
 {::nomarkdown}
 {% include research/nk-laptop-farm.html %}
 {:/nomarkdown}
 
-China hosts the largest share of overseas labour, an estimated 20,000 to 70,000 North Korean workers according to the MSMT. The MSMT adds that returns of 10,000 to 20,000 workers between 2023 and 2025 may have lowered the total to 20,000 to 50,000. NPR's account of Kim Jong Un's December visit to Beijing reports no technology, AI or sanctions content, and Leif-Eric Easley of Ewha Womans University said implementing UN sanctions does not appear to be a priority for China. The MSMT says Chinese-based networks provide cash-out channels as well. There is no public record to confirm Chinese AI transfers to North Korea.
+The MSMT estimates 20,000 to 70,000 North Korean workers in China, the largest share of overseas labour. It reports that 10,000 to 20,000 returned to North Korea from China between 2023 and 2025, which it links to the border reopening and changes in the bilateral relationship, and that about 10,000 new workers arrived between January 2025 and January 2026, a figure it says is likely higher. The MSMT says Chinese-based networks provide cash-out channels as well, meaning ways to turn stolen crypto into spendable money. There is no public record to confirm Chinese AI transfers to North Korea.
 
-The MSMT puts 15,000 to 30,000 North Korean workers in Russia, some reportedly in drone production. Its first report in May 2025, says Russia is believed to have provided electronic-warfare equipment. On AI itself, The Moscow Times and SBS News reported that Russia's education ministry said after talks on October 19 that the two sides discussed AI. That is a declared interest with no signed agreement, stated scope or sign of a technology pipeline. We judge that any visible help with AI is likelier to come from Russia, through the military relationship around drones and electronic warfare. The MSMT describes China's role as hosting workers and cash-out. A commentary by Benjamin Young for the Korea Economic Institute of America says Kim has made indigenous drone development a priority but without any explicit mention of AI.
+The MSMT puts 15,000 to 30,000 North Korean workers in Russia, some reportedly in drone production. Its first report, in May 2025, says Russia is believed to have provided electronic-warfare equipment. On AI itself, The Moscow Times and SBS News reported that Russia's education ministry said the two sides discussed AI after talks on October 19. That is a declared interest with no signed agreement or sign of a technology pipeline. If visible help appears, the documented military ties make Russia the place to watch, though we found no evidence of it. The MSMT describes China's role as hosting workers and cash-out.
 
 ### Cash-out and laundering networks
 
-The MSMT's October 2025 report estimated that North Korea stole about $2.84 billion in cryptocurrency from January 2024 to September 2025. According to the Korea Herald's account, it found that Chinese nationals and China's financial system were heavily involved in cashing out, with help from networks in Russia, Hong Kong and Cambodia, among others. On November 12 the Justice Department said freezes of Binance-linked assets exceeded $2.7 billion and that it had court authority to seize/ restrain more than $1.2 billion. Freezes show defenders can act after a theft; whether they can close cash-out is an open question.
+The MSMT's October 2025 report estimated that North Korea stole about $2.84 billion in cryptocurrency from January 2024 to September 2025. According to the Korea Herald's account, the only version we read, it found that channels in China were heavily used for cashing out, with help from networks in Russia, Hong Kong and Cambodia, among others. On November 12 the Justice Department put the Binance-linked freeze at more than $2.7 billion and said it had court authority to seize or restrain more than $1.2 billion of that. On November 23 it filed a civil action to forfeit, meaning permanently take, more than $1.1 billion in USDC, a dollar-linked stablecoin, tied to the theft, and said almost $3 billion had been frozen, seized or returned since. The forfeiture claim is undecided. Fast action by exchanges and issuers may work. Whether it holds against slower laundering is untested.
 
 {::nomarkdown}
 {% include research/nk-cash-out.html %}
@@ -566,26 +633,71 @@ The MSMT's October 2025 report estimated that North Korea stole about $2.84 bill
 
 ### Foreign AI platforms and local models
 
-Anthropic reports that the operatives used Claude under false identities, and the FBI says facilitators help buy and fund access to AI models. Anthropic can ban accounts and Google's watermarks make some content traceable, though a ban removes only an account. Radio Free Asia also reports that workers expanded over the past year into AI-training platforms, which pay people to grade model answers or review code. Local models are the other route. Genians found Kimsuky running in local model where they leave no vendor logs. TrendAI's first-half 2026 report adds that North Korea deploys hundreds of virtual private servers (rented remote computers) around the world, which TrendAI says are used for experimenting with AI. TrendAI also says North Korea will have to keep relying on asymmetric methods, among them servers outside the country and AI training in Russia. We read that as the vendor's assessment; the pages we saw give no evidence for it, and it sits against our finding of no documented Russian AI help.
+Anthropic reports that the operatives used Claude under false identities, and the FBI's 2025 notice, which we read in part, says facilitators help buy and fund web services. Anthropic can ban accounts and Google's watermarks make some content traceable, though a ban removes only an account. Radio Free Asia also reports, in a piece we read only as a snippet, that workers expanded over the past year into AI-training platforms, which pay people to grade model answers or review code. Local models are the other route. Genians found Kimsuky running local models, which leave no vendor logs. TrendAI's first-half 2026 report adds that North Korea deploys hundreds of virtual private servers (rented remote computers) around the world, which TrendAI says are used for experimenting with AI. TrendAI also says North Korea will keep relying on servers outside the country and on AI training in Russia. That is the vendor's assessment. We did not see the supporting evidence in the summary we read, and it conflicts with our finding that no Russian AI help is documented.
+
+## What North Korea builds
+
+North Korea has worked on AI for years, and its institutions are visible. Kim Il Sung University turned its information science faculty into an AI faculty in July 2025, according to News1 as carried by AFPBB. In late 2026 state television showed a domestic chatbot, which Radio Free Asia (RFA) reports tells users to ask only science and technology questions and bans political ones. Minjung Kim, an analyst quoted by RFA, called it more a propaganda tool than evidence of capability.
+
+The North Korean press shows the same turn. South Korea's Institute for National Security Strategy reviewed Rodong Sinmun, the ruling party's newspaper, and found limited coverage of foreign AI until 2023, repeated citation of foreign leaders on the subject from 2024, and from December 2024 a link between AI and military innovation, nationalization and state-led models. Its brief says authorities now portray AI as a strategic asset the state must take responsibility for.
+
+State media made a military claim too. Reuters reported that North Korean state media said the country tested tactical cruise missiles on May 26, 2026 and described their hit accuracy as AI-guided. TrendAI's first-half 2026 report, which we read only in summary, calls the May AI-guided missile tests confirmed. We could not find any independent description of what the AI does.
+
+On hardware, the public evidence is modest. Minjung Kim's June 2026 analysis of North Korean research papers, which we read in a summary, found chips released between 2016 and 2018, several of them consumer or mobile parts. How the chips got into North Korea is not confirmed. The RFA summary we read describes rerouting through third countries, called transshipment, as an inference. RFA's December 2026 report adds that unreliable power limits how continuously North Korea can run large language models, and quotes Minjung Kim saying that open-weight models need only a few older chips to be tuned, which could get around export controls on advanced chips. Minjung Kim does not say North Korea has done this.
+
+We found nothing linking North Korea's domestic AI program to its hackers. The hackers use foreign tools. The domestic program is held back by power shortages, old chips and isolation.
+
+## What the record can and cannot see
+
+Every AI claim in this report comes from an organization that could see only part of the picture. Microsoft, Google, Anthropic and OpenAI see activity that crosses their own platforms. OpenAI's case study of Korean-language operators says it could not independently attribute them to North Korea, and it blocks access from North Korea, so any North Korean use would have to arrive by other routes. According to CyberScoop's account of the report, OpenAI described the actors it banned in October 2025 as fitting AI into existing workflows rather than building new ones around it. Models hosted in China, or run locally, as Genians found for Kimsuky, produce logs that Western vendors cannot see.
+
+{::nomarkdown}
+{% include research/nk-fog.html %}
+{:/nomarkdown}
+
+Claims here fall into one of six sourcing levels in the table below, and the text says which where it matters. Stated means a government document says it. Seen means an AI company saw it in its own logs or watermarks. Assessed means a security company inferred it from its own data. Reported by the victim means the affected company says so. Projection or opinion means a view with no direct observation behind it, and Not shown means we looked and found no public evidence.
+
+| Level | What it covers |
+|---|---|
+| Stated in a government document | IT workers use AI to hide their identities (July 31 alert). Facilitators help buy and fund web services (FBI, 2025). Networks use AI tools (Treasury, October 28). Deepfake video mentioned in a campaign the Justice Department links to $400 million in theft (November 12). The Binance theft is attributed to North Korea (FBI, October 31). |
+| Seen by an AI provider, in its logs or its own watermarks | Operatives used Claude to build identities and do the work (Anthropic). SynthID watermarks on recruiter-profile images (Google). |
+| Assessed by a security company | AI in lures, code and personas (Microsoft, CrowdStrike, Google). AI-made decoys, an AI-generated backdoor and coding-agent traces (Genians, Check Point). Mandiant (Google's incident-response unit) reported a fake-Zoom case in February but could not verify the AI use. Chainalysis links a rise in code-related crypto exploits to releases of open-weight AI models, as a correlation, and for no North Korean theft. |
+| Reported by the victim, initial | Binance: an internal AI tool in the intrusion path, role unclear. |
+| Projection or opinion | Autonomous attacks, military AI progress, Russian or Chinese technology help. |
+| Not shown in anything we read | AI generating or running the large crypto thefts that governments or security firms link to North Korea, such as Bybit and Binance. A North Korean frontier-scale model. A foreign supply of AI chips. |
+
+The published cases are probably only part of the real picture, because an actor that leaves no traces shows up nowhere. Many sources here are security vendors that also sell products. When the FBI, Microsoft and CrowdStrike agree, that is weaker proof than it looks, because they may be describing the same cases, and vendors name groups differently, so we keep each source's own group names. The lure findings we read come from file metadata, writing style or leftover prompts, and those clues can point toward AI and still be wrong.
 
 ## What comes next
 
-These are our judgments through the end of 2026. Unio Analytics use three bands: "Likely" means we would be surprised not to see it, "unlikely" means we would be surprised to see it, and "possible" covers everything between.
+These are our judgments through the end of 2027. We use three bands: "Likely" means we expect to see it, "unlikely" means we would be surprised to see it, and "possible" covers everything between. Each call also carries a confidence label. Confidence says how strong the evidence behind the call is, and it is separate from how likely the event is.
 
 {::nomarkdown}
 {% include research/nk-forecast.html %}
 {:/nomarkdown}
 
-The scheme's main adaptation, more intermediaries and more small farms in other countries, is likely to keep pace with enforcement. We judge that individual people are replaceable and that host states and cash-out are harder to replace at volume. CrowdStrike, quoted by The Hacker News, said the October action would likely slow the group only in the immediate areas. The alert names China and Russia as places where workers live, the MSMT documents the scale. As far as Unio Analytics asssses it, neither government shows signs of acting on it. Without host-state cooperation, allied pressure raises costs and eventually slows the work.
+The FBI says workers and their helpers now use more middlemen and more small laptop farms. We expect that to keep pace with enforcement. We judge that North Korea can find another worker quickly. Replacing a host country or a cash-out network takes much longer. CrowdStrike, quoted by The Hacker News, said the October action would likely slow the group only in the immediate areas. The alert names China and Russia as places where workers live, and the MSMT documents the scale. We found no public sign that either government has acted on it. If China and Russia do not cooperate, allied sanctions and indictments will make the work cost more and, over time, slow it down. If few reports come out next year, activity may be unchanged, because fewer people may have looked.
 
-If a Ukraine ceasefire cut Russia's demand for North Korean munitions and workers, the effect on cyber revenue could go either way: Pyongyang might lean harder on theft, or lose Russian cover and hosting.
+A North Korean frontier-scale model, one close to the largest commercial models, is unlikely by the end of 2027 given its power supply and old chips, and we hold that with moderate confidence. Russian or Chinese help with compute, models or training could happen unseen, but visible help is unlikely by then, and if it comes we expect it first as an MSMT finding or a sanctions designation that names a military or drone channel.
 
-A North Korean frontier-scale model is unlikely by the end of 2027 given its power supply and old chips. Russian or Chinese help with compute, models or training could happen unseen, but visible help is unlikely by then, and if it comes we expect it first as an MSMT finding or a sanctions designation that names a military or drone channel.
+## What the Canadian record says
 
-## What the Canadian report says
+This section is information only. It is not legal, security or compliance advice.
 
-A July 2025 advisory from the RCMP, Public Safety Canada, Global Affairs Canada, FINTRAC and the Canadian Centre for Cyber Security warned Canadian businesses about North Korean IT workers, listed AI-enabled deepfakes as a red flag, and noted Canada's sanctions under the United Nations Act and the Special Economic Measures Act.
+A July 2025 advisory on the RCMP website, which we read in part, warned Canadian businesses about North Korean IT workers. It was issued by the RCMP, Public Safety Canada, Global Affairs Canada, FINTRAC (Canada's financial intelligence unit) and the Canadian Centre for Cyber Security. It says workers may use AI-enabled deepfake technologies to obscure their identities, and it mentions Canadian sanctions in connection with hiring such a worker. The July 2026 multinational alert, which Canada.ca lists as issued with Canada's participation, lists unnatural language as one sign among several.
 
-Unio Analytics cannot verify whether Canadian employers' identity checks catch the AI-assisted identities or whether any Canadian victim has disclosed an intrusion that began at an AI coding tool. At the G20 summit in Florida in December 2026, according to The Logic, Prime Minister Carney pressed for an international technology stability board modelled on the Financial Stability Board.
+Canada has its own reported case. CBC's the fifth estate, as ICIJ summarized it on November 30, 2026, described suspected North Korean involvement in a Canadian government contract. We read only that summary, and the status may have changed. It says the RCMP carried out a search in connection with the investigation, that the investigation is continuing and that no one has been charged. We found no police or court document and no Canadian indictment, and we do not identify any company or person.
 
-**What nobody can know from outside** Nobody outside can say how much AI is really in use, since many actors leave no traces, or what the claims about North Korea's chatbot, faculty and drone programs amount to, since they come from state outlets and from analysts who work from them.
+The Canadian Centre for Cyber Security's National Cyber Threat Assessment 2025-2026 calls North Korea a persistent and well-resourced cybercrime threat to Canada, and says AI is almost certainly lowering barriers to entry for malicious cyber activity generally. The 2027-2028 edition, issued in November 2026, includes a case study on North Korean IT workers. The July 15, 2026 FINTRAC notice, which we read in part, describes dealings involving North Korea as high risk.
+
+Canada has at least two sets of North Korea sanctions regulations, one under the United Nations Act and one under the Special Economic Measures Act. We read only parts of the texts and do not describe what they prohibit.
+
+Three questions remain open: whether Canadian employers' identity checks catch AI-assisted identities, whether any Canadian victim has been hit through an AI coding tool, and whether any of the sanctions bans reaches an employer that hired a worker without knowing who they were. We cannot answer the first two, and the third is a legal question this piece does not answer.
+
+## What we do not know yet
+
+Nobody outside can say how much AI is really in use, since many actors leave no traces. We also cannot tell what North Korea's chatbot, faculty and missile claims amount to, since they come from state outlets and from analysts who work from them.
+
+AI helps these operations do more of the same work. It has not replaced the person running them. We found no public measurement of how much money that extra work brought in.
+
+This research uses public sources only. It is not legal, compliance or security advice, and the views are the author's own, not those of the author's employer.
